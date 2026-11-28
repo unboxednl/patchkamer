@@ -86,7 +86,7 @@ Totaal 88 maten; bij 110 BPM ongeveer 3 minuten 12.
 - Percussie: [Latin Percussion](../../devices/drums/LatinPercussion/AGENTS.md); tunes in [latin-percussion-styles](../../tunes/latin-percussion-styles.patchkamer-tunes.json), mappen `Salsa`, `Son`, `Mambo`, `Cha-Cha-Cha`, `Rumba`, `Bossa Nova`, `Samba`, `Merengue`, `Bachata`, `Cumbia`, `Reggaeton`, `Latin Jazz`, `Latin Soul`.
 - Rhythm: [Euclidean Rhythms](../../devices/sequencers/EuclideanRhythms/AGENTS.md), map `Afro & Latin` in [euclidean-rhythms](../../presets/euclidean-rhythms.patchkamer-presets.json); [Pattern Tracker](../../devices/sequencers/PatternTracker/AGENTS.md), map `World and Latin` (`Bossa Nova Rows`, `Samba Batucada Rows`); [Clip Arranger](../../devices/sequencers/ClipArranger/AGENTS.md), map `Reggae & World`.
 - Bas en keys: [Basic Mono](../../devices/synths/BasicMono/AGENTS.md), [Low Bass](../../devices/synths/LowBass/AGENTS.md) (map `Funk`), [Stage Keys](../../devices/synths/StageKeys/AGENTS.md) (mappen `Funk`, `Jazz`), [Karplus String](../../devices/synths/KarplusString/AGENTS.md) (mappen `World`, `Flamenco`).
-- Blazers: [Triple Osc Poly](../../devices/synths/TripleOscPoly/AGENTS.md) (map `Funk`), [Chord Poly](../../devices/synths/ChordPoly/AGENTS.md).
+- Blazers: [Triple Osc Poly](../../devices/synths/TripleOscPoly/AGENTS.md) (map `Funk`), [Chord Poly](../../devices/synths/ChordPoly/AGENTS.md), [Brass Section](../../devices/synths/BrassSection/AGENTS.md) (map `Funk`) en [Brass Studio](../../devices/synths/BrassStudio/AGENTS.md) (tag `style/latin`) voor hoornstabs.
 - Effecten: [Room](../../devices/effects/Room/AGENTS.md).
 
 ## Minimale startconfiguratie

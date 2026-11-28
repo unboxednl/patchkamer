@@ -4,6 +4,11 @@
 
 Alle belangrijke wijzigingen in Patchkamer (de host en de desktop-app) per versie. Het versienummer staat in `patchkamer/version.json` en onder **Instellingen > Versie**. Oudere geschiedenis staat in het git-log.
 
+## 0.50.2 (2026-11-28)
+
+### Opgelost
+- **Documentatie: gemiste kruisverwijzingen en een verouderd versienummer.** Zeven bestaande apparaten/presets ontbraken in de sectie "Passende devices, tunes en presets" van hun stijlgids (o.a. Formant Singer in dark-ambient.md, Brass Section/Brass Studio in cinematic.md en afrobeat-latin.md, Woodwinds in reggae-dub.md, de preset "UK Garage 2-Step" in garage-2step.md); toegevoegd, geen nieuwe apparaten. `songs/AGENTS.md` noemde nog contractversie 1.13 in plaats van 1.36, gecorrigeerd. Twee korte sub-paragrafen toegevoegd: break-chopping met Loop Slicer in drum-and-bass.md (Jungle) en de lange opbouw in trance.md (Progressive Trance). Geen apparaat-, host- of contractwijziging.
+
 ## 0.50.1 (2026-11-28)
 
 ### Opgelost

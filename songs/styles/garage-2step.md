@@ -79,7 +79,7 @@ Totaal 64 maten; bij 132 BPM ongeveer 1 minuut 56.
 - Drums: [Drum Kit](../../devices/drums/DrumKit/AGENTS.md) en [Drum Machine](../../devices/drums/DrumMachine/AGENTS.md) (map `Drum & Bass`, tune `Two-Step`), [Pulse Drums](../../devices/drums/PulseDrums/AGENTS.md) (map `Breaks`, tune `Two-Step`), [Euclidean Rhythms](../../devices/sequencers/EuclideanRhythms/AGENTS.md) (map `Drum & Bass and Breakbeat`, preset `Two-Step Break`).
 - Bas: [Acid Stepper](../../devices/synths/AcidStepper/AGENTS.md) (map `Garage`, `Two-Step Bass`), [Low Bass](../../devices/synths/LowBass/AGENTS.md) (map `Garage`).
 - Akkoorden: [Chord Poly](../../devices/synths/ChordPoly/AGENTS.md) (map `Garage`, `Garage Stab`), [Poly Chorus](../../devices/synths/PolyChorus/AGENTS.md) (map `Deep House`), [Stage Keys](../../devices/synths/StageKeys/AGENTS.md).
-- Sequencers: [Chord Sequencer](../../devices/sequencers/ChordSequencer/AGENTS.md) (map `Deep House` in [chord-sequencer](../../presets/chord-sequencer.patchkamer-presets.json)), [Step Sequencer](../../devices/sequencers/StepSequencer/AGENTS.md).
+- Sequencers: [Chord Sequencer](../../devices/sequencers/ChordSequencer/AGENTS.md) (map `Deep House` in [chord-sequencer](../../presets/chord-sequencer.patchkamer-presets.json)), [Step Sequencer](../../devices/sequencers/StepSequencer/AGENTS.md), [Clip Arranger](../../devices/sequencers/ClipArranger/AGENTS.md) (kant-en-klare opzet "UK Garage 2-Step", map `Bass Music` in [clip-arranger](../../presets/clip-arranger.patchkamer-presets.json)).
 - Effecten: [Room](../../devices/effects/Room/AGENTS.md), [Pump](../../devices/effects/Pump/AGENTS.md).
 
 ## Minimale startconfiguratie

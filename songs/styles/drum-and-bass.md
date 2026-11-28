@@ -98,12 +98,22 @@ De map `drum-and-bass` heeft drie songs, elk in een eigen smaak; kijk er bij een
 - Drumkit-tunes hebben `run: false` (zie [tunes/AGENTS.md](../../tunes/AGENTS.md)): stuur de drums met een sequencer aan.
 - Meet de Master Chain: met de preset `Drum & bass` en veel energie zit de limiter in de drops op het plafond. Zet de kanalen zachter als de piek bij elke seconde op het plafond staat.
 
+## Jungle: break-chopping met Loop Slicer
+
+Jungle is binnen deze gids geen apart tempo of toonsoort, maar een andere ritmetechniek: in plaats van een geprogrammeerde twee-step beat wordt een samplebreak in stukken gehakt en herordend.
+
+- Render of importeer een break (bijvoorbeeld uit [break-loops](../../samples/break-loops.patchkamer-samples.json)) in [Loop Slicer](../../devices/samplers/LoopSlicer/AGENTS.md) (map `Jungle` in [loop-slicer-styles](../../tunes/loop-slicer-styles.patchkamer-tunes.json)); snijd de break in gelijke slices.
+- Stuur de slices aan met [Pattern Tracker](../../devices/sequencers/PatternTracker/AGENTS.md) en de patronen uit [loop-slicer-break-chops](../../tunes/loop-slicer-break-chops.patchkamer-tunes.json): herordenen (stutter, slices overslaan of terugspoelen) geeft het kenmerkende rollende gevoel.
+- Songtempo = tempo van de break; swing 0, de groove zit al in de break, niet in het raster.
+- Voorbeeld: [rolling-jungle](../jungle/rolling-jungle.patchkamer-song.json) (songmap `jungle`, naast `drum-and-bass`).
+
 ## Passende devices, tunes en presets
 
 - Drums: [Drum Kit](../../devices/drums/DrumKit/AGENTS.md) en [Drum Machine](../../devices/drums/DrumMachine/AGENTS.md), map `Drum & Bass` in [drum-kit-styles](../../tunes/drum-kit-styles.patchkamer-tunes.json) en [drum-machine-styles](../../tunes/drum-machine-styles.patchkamer-tunes.json); [Loop Slicer](../../devices/samplers/LoopSlicer/AGENTS.md), map `Drum and Bass` in [loop-slicer-styles](../../tunes/loop-slicer-styles.patchkamer-tunes.json).
 - Bas: [Low Bass](../../devices/synths/LowBass/AGENTS.md) (map `Drum & Bass`), [Sub Line](../../devices/synths/SubLine/AGENTS.md) (map `Drum & Bass`), [Cross Mod Mono](../../devices/synths/CrossModMono/AGENTS.md) (map `Drum & Bass`), [Patch Mono](../../devices/synths/PatchMono/AGENTS.md) (map `Drum & Bass`), [Duofone](../../devices/synths/Duofone/AGENTS.md) (map `Drum & Bass`).
 - Sequencers: [Euclidean Rhythms](../../devices/sequencers/EuclideanRhythms/AGENTS.md) (map `Drum & Bass and Breakbeat` in [euclidean-rhythms](../../presets/euclidean-rhythms.patchkamer-presets.json)); [Clip Arranger](../../devices/sequencers/ClipArranger/AGENTS.md) (map `Bass Music`, [clip-arranger](../../presets/clip-arranger.patchkamer-presets.json)); [Pattern Playlist](../../devices/sequencers/PatternPlaylist/AGENTS.md) (map `Bass Music`).
 - Pads: [Chord Poly](../../devices/synths/ChordPoly/AGENTS.md), [Mist](../../devices/synths/Mist/AGENTS.md).
+- Liquid: [Funk Bass](../../devices/synths/FunkBass/AGENTS.md) voor bassgitaar; [Woodwinds](../../devices/synths/Woodwinds/AGENTS.md) en [Bowed Ensemble](../../devices/synths/BowedEnsemble/AGENTS.md) (beide map `Liquid DnB`) voor fluit en strijkers; [Loop Slicer](../../devices/samplers/LoopSlicer/AGENTS.md), tune "Vinyl Stab" (map `Hip-hop` in [loop-slicer-styles](../../tunes/loop-slicer-styles.patchkamer-tunes.json)) voor vinyltextuur.
 - Effecten: [Room](../../devices/effects/Room/AGENTS.md), [Pump](../../devices/effects/Pump/AGENTS.md), [Grit](../../devices/effects/Grit/AGENTS.md).
 
 ## Minimale startconfiguratie

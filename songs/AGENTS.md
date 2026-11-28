@@ -45,7 +45,7 @@ Bovenste niveau:
 | `license` | `"CC-BY-4.0"` | 64 tekens |
 | `description` | korte omschrijving | de host kapt af op 400 tekens |
 | `created` | ISO-tijd, bijvoorbeeld `"2026-11-05T00:00:00.000Z"` | |
-| `patchkamer` | contractversie waarvoor je bouwde, nu `"1.13"` | controleer met `head -1 ../contract/PATCHKAMER-CONTRACT_NL.md` |
+| `patchkamer` | contractversie waarvoor je bouwde, nu `"1.36"` | controleer met `head -1 ../contract/PATCHKAMER-CONTRACT_NL.md` |
 | `basedOn` | optioneel: `{ title, author, license }` van het werk waarop je voortbouwt | alleen als dat waar is |
 | `workspace` | de werkruimte (hieronder) | verplicht, met een lijst `devices` |
 
@@ -121,7 +121,7 @@ De kleinste song die geluid geeft: Step Sequencer, Basic Mono, Speakers. Het is 
  "license": "CC-BY-4.0",
  "description": "The smallest song that makes sound: a step sequencer plays a one-bar bass line on a mono synth.",
  "created": "2026-11-05T00:00:00.000Z",
- "patchkamer": "1.13",
+ "patchkamer": "1.36",
  "workspace": {
   "format": "patchkamer-werkruimte",
   "formatVersion": 1,
@@ -450,7 +450,7 @@ Dit bestand is het toegangspunt. De rest:
 - [../docs/tools/list-devices.py](../docs/tools/list-devices.py): genereert de tabellen in de `AGENTS.md`-bestanden
 
 **Contract en algemeen**
-- [../AGENTS.md](../AGENTS.md): een apparaat bouwen; [../contract/PATCHKAMER-CONTRACT_NL.md](../contract/PATCHKAMER-CONTRACT_NL.md) en [../contract/PATCHKAMER-CONTRACT_EN.md](../contract/PATCHKAMER-CONTRACT_EN.md) (huidige versie 1.13, zie [§13c](../contract/PATCHKAMER-CONTRACT_NL.md#13c-tunes-presets-songs-licenties-en-instrumenten-v19)); [../LICENSING.md](../LICENSING.md)
+- [../AGENTS.md](../AGENTS.md): een apparaat bouwen; [../contract/PATCHKAMER-CONTRACT_NL.md](../contract/PATCHKAMER-CONTRACT_NL.md) en [../contract/PATCHKAMER-CONTRACT_EN.md](../contract/PATCHKAMER-CONTRACT_EN.md) (huidige versie 1.36, zie [§13c](../contract/PATCHKAMER-CONTRACT_NL.md#13c-tunes-presets-songs-licenties-en-instrumenten-v19)); [../LICENSING.md](../LICENSING.md)
 
 **Handleidingen (Nederlands · Engels)**
 - Algemeen: [NL](../docs/USER-MANUAL_NL.md) · [EN](../docs/USER-MANUAL_EN.md); bewaren en delen van songs: [NL](../docs/USER-MANUAL_NL.md#8-bewaren-openen-en-delen) · [EN](../docs/USER-MANUAL_EN.md#8-save-open-and-share)

@@ -73,6 +73,15 @@ Totaal 144 maten, bij 138 BPM ongeveer 4 minuten 10.
 - Veelgemaakte fouten: te weinig contrast tussen break en drop; hook te vroeg; bas die over de kick heen speelt zonder sidechain; geen riser.
 - Filter en reverb-automatisering over de opbouw (zie [Multi-Segment Envelope](../../devices/modulators/Mseg/AGENTS.md)).
 
+## Progressive: lange opbouw
+
+Progressive trance gebruikt dezelfde apparaten en harmonie als hierboven, maar met een veel langzamer tempo van verandering: lagen komen er één voor één bij, niet per 8 of 16 maten maar per 16 tot 32 maten.
+
+- Houd per filterbeweging of extra laag 16 tot 32 maten aan (zie [MUSIC-THEORY.md](../MUSIC-THEORY.md) §9 en §10 voor de algemene opbouwtheorie); automatiseer met [Multi-Segment Envelope](../../devices/modulators/Mseg/AGENTS.md) of [Drift](../../devices/modulators/Drift/AGENTS.md) over die lengte.
+- Akkoorden: [Chord Poly](../../devices/synths/ChordPoly/AGENTS.md), map `Progressive Trance` in [chord-poly-styles](../../tunes/chord-poly-styles.patchkamer-tunes.json).
+- Tempo iets lager dan uplifting trance (126 tot 132 BPM); verder dezelfde ritme- en basstructuur als hierboven.
+- Voorbeeld: [slow-horizon](../progressive/slow-horizon.patchkamer-song.json) (songmap `progressive`), 224 maten, twee pieken na een lange opbouw.
+
 ## Passende devices, tunes en presets
 
 - Drums: [Drum Kit](../../devices/drums/DrumKit/AGENTS.md) en [Drum Machine](../../devices/drums/DrumMachine/AGENTS.md), map `Trance` in [drum-kit-styles](../../tunes/drum-kit-styles.patchkamer-tunes.json) en [drum-machine-styles](../../tunes/drum-machine-styles.patchkamer-tunes.json).
