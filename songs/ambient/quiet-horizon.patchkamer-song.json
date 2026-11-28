@@ -1,0 +1,1631 @@
+{
+ "format": "patchkamer-song",
+ "formatVersion": 1,
+ "title": "Quiet Horizon",
+ "author": "",
+ "license": "CC-BY-4.0",
+ "description": "A compact ambient starter song in C Lydian at 64 BPM (48 bars, about 3 minutes): an open-fifth pad progression (C, D, C, Am) over a steady low C pedal drone, with a sparse bell melody that enters mid-song and fades out at the end. Meant to be opened, played once, and then replaced piece by piece with your own devices. Checked on paper and with the measurement script only; it has not been listened to.",
+ "created": "2026-11-28T00:00:00.000Z",
+ "patchkamer": "1.36",
+ "workspace": {
+  "format": "patchkamer-werkruimte",
+  "formatVersion": 1,
+  "name": "Quiet Horizon",
+  "defs": [],
+  "sources": [],
+  "bpm": 64,
+  "swing": 0,
+  "view": {
+   "x": 0,
+   "y": 0,
+   "scale": 1
+  },
+  "sections": [
+   {
+    "name": "1 · Sequencers",
+    "n": 1,
+    "color": "#e8ae61",
+    "alpha": 0.16,
+    "line": "solid",
+    "fs": 32,
+    "x": -30,
+    "y": -80,
+    "w": 1400,
+    "h": 960,
+    "members": [
+     "d1"
+    ]
+   },
+   {
+    "name": "2 · Instruments",
+    "n": 2,
+    "color": "#4fd1c5",
+    "alpha": 0.16,
+    "line": "solid",
+    "fs": 32,
+    "x": 1432,
+    "y": -80,
+    "w": 1180,
+    "h": 2700,
+    "members": [
+     "d2",
+     "d3",
+     "d4"
+    ]
+   },
+   {
+    "name": "3 · Modulation",
+    "n": 3,
+    "color": "#b794f4",
+    "alpha": 0.16,
+    "line": "solid",
+    "fs": 32,
+    "x": 2672,
+    "y": -80,
+    "w": 700,
+    "h": 600,
+    "members": [
+     "d5"
+    ]
+   },
+   {
+    "name": "4 · Effects",
+    "n": 4,
+    "color": "#63b3ed",
+    "alpha": 0.16,
+    "line": "solid",
+    "fs": 32,
+    "x": 3432,
+    "y": -80,
+    "w": 380,
+    "h": 600,
+    "members": [
+     "d6"
+    ]
+   },
+   {
+    "name": "5 · Mix and master",
+    "n": 5,
+    "color": "#f6ad55",
+    "alpha": 0.16,
+    "line": "solid",
+    "fs": 32,
+    "x": 3872,
+    "y": -80,
+    "w": 900,
+    "h": 2140,
+    "members": [
+     "d7",
+     "d8",
+     "d9"
+    ]
+   }
+  ],
+  "devices": [
+   {
+    "id": "d1",
+    "def": "nl.patchkamer.cliparranger",
+    "version": "1.39.0",
+    "x": 0,
+    "y": 0,
+    "state": {
+     "title": "Quiet Horizon",
+     "tracks": [
+      {
+       "name": "Pad",
+       "target": "Layered Landscape",
+       "type": "notes",
+       "color": "#80c9af",
+       "mute": false,
+       "solo": false,
+       "transpose": 0,
+       "velocity": 1,
+       "gate": 1,
+       "swing": 0,
+       "clips": [
+        {
+         "name": "Intro A",
+         "bars": 8,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 0,
+           "note": 48,
+           "len": 128,
+           "vel": 0.32,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 1,
+           "step": 0,
+           "note": 55,
+           "len": 128,
+           "vel": 0.28,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          }
+         ],
+         "cc": []
+        },
+        {
+         "name": "Intro B",
+         "bars": 8,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 0,
+           "note": 48,
+           "len": 128,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 1,
+           "step": 0,
+           "note": 52,
+           "len": 128,
+           "vel": 0.36,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 2,
+           "step": 0,
+           "note": 55,
+           "len": 128,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 3,
+           "step": 0,
+           "note": 59,
+           "len": 128,
+           "vel": 0.33,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          }
+         ],
+         "cc": []
+        },
+        {
+         "name": "Main A",
+         "bars": 8,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 0,
+           "note": 48,
+           "len": 64,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 1,
+           "step": 0,
+           "note": 52,
+           "len": 64,
+           "vel": 0.46,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 2,
+           "step": 0,
+           "note": 55,
+           "len": 64,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 3,
+           "step": 0,
+           "note": 59,
+           "len": 64,
+           "vel": 0.42,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 4,
+           "step": 64,
+           "note": 50,
+           "len": 64,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 5,
+           "step": 64,
+           "note": 54,
+           "len": 64,
+           "vel": 0.46,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 6,
+           "step": 64,
+           "note": 57,
+           "len": 64,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          }
+         ],
+         "cc": []
+        },
+        {
+         "name": "Main B",
+         "bars": 8,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 0,
+           "note": 48,
+           "len": 64,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 1,
+           "step": 0,
+           "note": 52,
+           "len": 64,
+           "vel": 0.46,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 2,
+           "step": 0,
+           "note": 55,
+           "len": 64,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 3,
+           "step": 0,
+           "note": 59,
+           "len": 64,
+           "vel": 0.42,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 4,
+           "step": 64,
+           "note": 57,
+           "len": 64,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 5,
+           "step": 64,
+           "note": 60,
+           "len": 64,
+           "vel": 0.46,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 6,
+           "step": 64,
+           "note": 64,
+           "len": 64,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 7,
+           "step": 64,
+           "note": 67,
+           "len": 64,
+           "vel": 0.42,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          }
+         ],
+         "cc": []
+        },
+        {
+         "name": "Outro A",
+         "bars": 8,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 0,
+           "note": 48,
+           "len": 128,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 1,
+           "step": 0,
+           "note": 52,
+           "len": 128,
+           "vel": 0.34,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 2,
+           "step": 0,
+           "note": 55,
+           "len": 128,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 3,
+           "step": 0,
+           "note": 59,
+           "len": 128,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          }
+         ],
+         "cc": []
+        },
+        {
+         "name": "Outro B",
+         "bars": 8,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 0,
+           "note": 48,
+           "len": 128,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 1,
+           "step": 0,
+           "note": 55,
+           "len": 128,
+           "vel": 0.24,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          }
+         ],
+         "cc": []
+        }
+       ],
+       "liveClip": 0
+      },
+      {
+       "name": "Drone",
+       "target": "Drone Synth",
+       "type": "drone",
+       "color": "#e8ae61",
+       "mute": false,
+       "solo": false,
+       "transpose": 0,
+       "velocity": 1,
+       "gate": 1,
+       "swing": 0,
+       "clips": [
+        {
+         "name": "Intro A",
+         "bars": 8,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 0,
+           "note": 36,
+           "len": 128,
+           "vel": 0.45,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          }
+         ],
+         "cc": []
+        },
+        {
+         "name": "Intro B",
+         "bars": 8,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 0,
+           "note": 36,
+           "len": 128,
+           "vel": 0.45,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          }
+         ],
+         "cc": []
+        },
+        {
+         "name": "Main A",
+         "bars": 8,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 0,
+           "note": 36,
+           "len": 128,
+           "vel": 0.45,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          }
+         ],
+         "cc": []
+        },
+        {
+         "name": "Main B",
+         "bars": 8,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 0,
+           "note": 36,
+           "len": 128,
+           "vel": 0.45,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          }
+         ],
+         "cc": []
+        },
+        {
+         "name": "Outro A",
+         "bars": 8,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 0,
+           "note": 36,
+           "len": 128,
+           "vel": 0.45,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          }
+         ],
+         "cc": []
+        },
+        {
+         "name": "Outro B",
+         "bars": 8,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 0,
+           "note": 36,
+           "len": 128,
+           "vel": 0.45,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          }
+         ],
+         "cc": []
+        }
+       ],
+       "liveClip": 0
+      },
+      {
+       "name": "Bell",
+       "target": "Celestial Mechanics",
+       "type": "notes",
+       "color": "#bb9ee4",
+       "mute": false,
+       "solo": false,
+       "transpose": 0,
+       "velocity": 1,
+       "gate": 1,
+       "swing": 0,
+       "clips": [
+        {
+         "name": "Intro A",
+         "bars": 8,
+         "grid": 16,
+         "notes": [],
+         "cc": []
+        },
+        {
+         "name": "Intro B",
+         "bars": 8,
+         "grid": 16,
+         "notes": [],
+         "cc": []
+        },
+        {
+         "name": "Main A",
+         "bars": 8,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 8,
+           "note": 76,
+           "len": 12,
+           "vel": 0.55,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 1,
+           "step": 40,
+           "note": 79,
+           "len": 12,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 2,
+           "step": 72,
+           "note": 78,
+           "len": 14,
+           "vel": 0.55,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 3,
+           "step": 104,
+           "note": 81,
+           "len": 12,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          }
+         ],
+         "cc": []
+        },
+        {
+         "name": "Main B",
+         "bars": 8,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 8,
+           "note": 76,
+           "len": 12,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 1,
+           "step": 32,
+           "note": 72,
+           "len": 10,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 2,
+           "step": 56,
+           "note": 79,
+           "len": 14,
+           "vel": 0.55,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 3,
+           "step": 72,
+           "note": 81,
+           "len": 12,
+           "vel": 0.55,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 4,
+           "step": 96,
+           "note": 76,
+           "len": 12,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 5,
+           "step": 116,
+           "note": 84,
+           "len": 10,
+           "vel": 0.45,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          }
+         ],
+         "cc": []
+        },
+        {
+         "name": "Outro A",
+         "bars": 8,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 16,
+           "note": 76,
+           "len": 12,
+           "vel": 0.45,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 1,
+           "step": 64,
+           "note": 72,
+           "len": 16,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 2,
+           "step": 96,
+           "note": 79,
+           "len": 16,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          }
+         ],
+         "cc": []
+        },
+        {
+         "name": "Outro B",
+         "bars": 8,
+         "grid": 16,
+         "notes": [],
+         "cc": []
+        }
+       ],
+       "liveClip": 0
+      }
+     ],
+     "scenes": [
+      {
+       "name": "Intro A"
+      },
+      {
+       "name": "Intro B"
+      },
+      {
+       "name": "Main A"
+      },
+      {
+       "name": "Main B"
+      },
+      {
+       "name": "Outro A"
+      },
+      {
+       "name": "Outro B"
+      }
+     ],
+     "arrangement": [
+      {
+       "scene": 0,
+       "bars": 8,
+       "repeats": 1
+      },
+      {
+       "scene": 1,
+       "bars": 8,
+       "repeats": 1
+      },
+      {
+       "scene": 2,
+       "bars": 8,
+       "repeats": 1
+      },
+      {
+       "scene": 3,
+       "bars": 8,
+       "repeats": 1
+      },
+      {
+       "scene": 4,
+       "bars": 8,
+       "repeats": 1
+      },
+      {
+       "scene": 5,
+       "bars": 8,
+       "repeats": 1
+      }
+     ],
+     "mode": "song",
+     "songLoop": true,
+     "armed": true
+    }
+   },
+   {
+    "id": "d2",
+    "def": "nl.patchkamer.drone",
+    "version": "1.13.0",
+    "x": 1460,
+    "y": 0,
+    "state": {
+     "freq": 82,
+     "fine": 0,
+     "wave": "sawtooth",
+     "detune": 16,
+     "sub": 0.6,
+     "dlevel": 0.5,
+     "droneOn": true,
+     "dbOn": false,
+     "dbWave": "triangle",
+     "dbInt": 7,
+     "dbDet": 12,
+     "dbLvl": 0.4,
+     "noiseOn": true,
+     "ntype": "pink",
+     "nfreq": 600,
+     "nq": 0.8,
+     "nlevel": 0.3,
+     "cut": 900,
+     "res": 1,
+     "lrate": 0.05,
+     "ldepth": 400,
+     "pitchmod": 4,
+     "drive": 0.05,
+     "dtime": 0.6,
+     "dfb": 0.4,
+     "rsize": 9,
+     "rmix": 0.75,
+     "evt": "none",
+     "erate": 8,
+     "elevel": 0.5,
+     "seqOn": false,
+     "dbars": 4,
+     "glide": 0.08,
+     "gate": 0,
+     "lvl": 0.233,
+     "hold": true,
+     "dgrid": [
+      [
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1
+      ],
+      [
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1
+      ],
+      [
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1
+      ],
+      [
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1
+      ],
+      [
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1
+      ],
+      [
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1
+      ],
+      [
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1
+      ],
+      [
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1
+      ],
+      [
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1
+      ],
+      [
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1
+      ],
+      [
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1
+      ],
+      [
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1
+      ],
+      [
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1
+      ],
+      [
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1
+      ],
+      [
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1
+      ],
+      [
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1
+      ]
+     ]
+    }
+   },
+   {
+    "id": "d3",
+    "def": "nl.patchkamer.layeredlandscape",
+    "version": "1.14.1",
+    "x": 1460,
+    "y": 910,
+    "state": {
+     "l0level": 0,
+     "l0pan": 0,
+     "l0blend": 0.25,
+     "l0cutoff": 1800,
+     "l0resonance": 0.15,
+     "l0depth": 0.2,
+     "l0rate1": 0.017,
+     "l0rate2": 0.011,
+     "l0detune": 8,
+     "l0attack": 2.5,
+     "l0release": 8,
+     "l0transpose": 0,
+     "l0send": 0.5,
+     "l0shimmer": 0.05,
+     "l1level": 0.65,
+     "l1pan": -0.12,
+     "l1blend": 0.45,
+     "l1cutoff": 3000,
+     "l1resonance": 0.15,
+     "l1depth": 0.35,
+     "l1rate1": 0.031,
+     "l1rate2": 0.019,
+     "l1detune": 13,
+     "l1attack": 2,
+     "l1release": 7,
+     "l1transpose": 0,
+     "l1send": 0.65,
+     "l1shimmer": 0.2,
+     "l2level": 0.3,
+     "l2pan": 0.2,
+     "l2blend": 0.55,
+     "l2cutoff": 6000,
+     "l2resonance": 0.15,
+     "l2depth": 0.3,
+     "l2rate1": 0.047,
+     "l2rate2": 0.029,
+     "l2detune": 7,
+     "l2attack": 1.5,
+     "l2release": 6,
+     "l2transpose": 0,
+     "l2send": 0.75,
+     "l2shimmer": 0.25,
+     "l3level": 0.15,
+     "l3pan": 0,
+     "l3blend": 0.4,
+     "l3cutoff": 2600,
+     "l3resonance": 0.15,
+     "l3depth": 0.3,
+     "l3rate1": 0.023,
+     "l3rate2": 0.013,
+     "l3detune": 0,
+     "l3attack": 2.5,
+     "l3release": 5,
+     "l3transpose": 0,
+     "l3send": 0.45,
+     "l3shimmer": 0.03,
+     "l3noiseMix": 0.1,
+     "l3external": 0,
+     "master": 0.8,
+     "space": 0.7,
+     "damping": 0.4,
+     "fxAmount": 0.45,
+     "fxTime": 0.65,
+     "fxFeedback": 0.35,
+     "fxTone": 0.3,
+     "preset": "Quiet Dawn",
+     "root": 48,
+     "room": "largeM",
+     "fx": "tape",
+     "fxSync": "free",
+     "freeze": false,
+     "noteTarget": "pad",
+     "xAxis": "l1blend",
+     "yAxis": "l2blend",
+     "sceneA": "",
+     "sceneB": "",
+     "morph": 0,
+     "sampleLoop": true,
+     "smooth": true,
+     "l3texture": "tape",
+     "patternData": [
+      "{\"notes\": [0, 0, 0, 0, 3, 3, 3, 3, -2, -2, -2, -2, 5, 5, 5, 5, 0, 0, 0, 0, 3, 3, 3, 3, -2, -2, -2, -2, 5, 5, 5, 5, 0, 0, 0, 0, 3, 3, 3, 3, -2, -2, -2, -2, 5, 5, 5, 5, 0, 0, 0, 0, 3, 3, 3, 3, -2, -2, -2, -2, 5, 5, 5, 5], \"velocity\": [0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0], \"gate\": [2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8], \"motion\": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]}",
+      "{\"notes\": [0, 0, 0, 0, 3, 3, 3, 3, -2, -2, -2, -2, 5, 5, 5, 5, 0, 0, 0, 0, 3, 3, 3, 3, -2, -2, -2, -2, 5, 5, 5, 5, 0, 0, 0, 0, 3, 3, 3, 3, -2, -2, -2, -2, 5, 5, 5, 5, 0, 0, 0, 0, 3, 3, 3, 3, -2, -2, -2, -2, 5, 5, 5, 5], \"velocity\": [0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0], \"gate\": [2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8], \"motion\": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]}",
+      "{\"notes\": [0, 0, 0, 0, 3, 3, 3, 3, -2, -2, -2, -2, 5, 5, 5, 5, 0, 0, 0, 0, 3, 3, 3, 3, -2, -2, -2, -2, 5, 5, 5, 5, 0, 0, 0, 0, 3, 3, 3, 3, -2, -2, -2, -2, 5, 5, 5, 5, 0, 0, 0, 0, 3, 3, 3, 3, -2, -2, -2, -2, 5, 5, 5, 5], \"velocity\": [0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0], \"gate\": [2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8], \"motion\": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]}",
+      "{\"notes\": [0, 0, 0, 0, 3, 3, 3, 3, -2, -2, -2, -2, 5, 5, 5, 5, 0, 0, 0, 0, 3, 3, 3, 3, -2, -2, -2, -2, 5, 5, 5, 5, 0, 0, 0, 0, 3, 3, 3, 3, -2, -2, -2, -2, 5, 5, 5, 5, 0, 0, 0, 0, 3, 3, 3, 3, -2, -2, -2, -2, 5, 5, 5, 5], \"velocity\": [0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0], \"gate\": [2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8], \"motion\": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]}"
+     ],
+     "l0mode": "off",
+     "l0structure": "drone2",
+     "l0wave": 12,
+     "l0filter": "lp",
+     "l0chord": "single",
+     "l0mute": false,
+     "l0solo": false,
+     "l0length": 16,
+     "l0division": 16,
+     "l1mode": "notes",
+     "l1structure": "pad1",
+     "l1wave": 6,
+     "l1filter": "lp",
+     "l1chord": "single",
+     "l1mute": false,
+     "l1solo": false,
+     "l1length": 16,
+     "l1division": 8,
+     "l2mode": "hold",
+     "l2structure": "atmos2",
+     "l2wave": 12,
+     "l2filter": "lp",
+     "l2chord": "fifth",
+     "l2mute": false,
+     "l2solo": false,
+     "l2length": 16,
+     "l2division": 4,
+     "l3mode": "hold",
+     "l3structure": "noise",
+     "l3wave": 0,
+     "l3filter": "lp",
+     "l3chord": "single",
+     "l3mute": false,
+     "l3solo": false,
+     "l3length": 16,
+     "l3division": 2
+    }
+   },
+   {
+    "id": "d4",
+    "def": "nl.patchkamer.celestialmechanics",
+    "version": "1.14.1",
+    "x": 1460,
+    "y": 1680,
+    "state": {
+     "gravity": 2,
+     "orbit": 1,
+     "ecc": 0.3,
+     "time": 0.6,
+     "hole": 0,
+     "light": 25,
+     "couple": 0.4,
+     "grain": 0.2,
+     "flare": 0,
+     "pulsar": 0,
+     "comets": 0,
+     "ether": 0.8,
+     "echo": 0.5,
+     "level": 0.58,
+     "scale": "minorPentatonic",
+     "life": "short",
+     "root": 45,
+     "preset": "Custom"
+    }
+   },
+   {
+    "id": "d5",
+    "def": "nl.patchkamer.swell",
+    "version": "1.14.0",
+    "x": 2700,
+    "y": 0,
+    "state": {
+     "profile": "rust",
+     "on": true,
+     "follow": false,
+     "sync": false,
+     "beats": 32,
+     "period": 90,
+     "depth": 0.4,
+     "warmth": 0.5,
+     "space": 0.6,
+     "motion": 0.15,
+     "human": 0.25,
+     "routes": {
+      "d3": {
+       "l1cutoff": {
+        "on": true,
+        "lane": "warmth",
+        "amount": -0.035
+       }
+      },
+      "d2": {
+       "cut": {
+        "on": true,
+        "lane": "warmth",
+        "amount": -0.035
+       }
+      }
+     }
+    }
+   },
+   {
+    "id": "d6",
+    "def": "nl.patchkamer.room",
+    "version": "1.15.1",
+    "x": 3460,
+    "y": 0,
+    "state": {
+     "sync": true,
+     "time": 0.375,
+     "fb": 0.3,
+     "hp": 200,
+     "dsend": 0.1,
+     "size": 8,
+     "tone": 3000,
+     "wet": 0.55
+    }
+   },
+   {
+    "id": "d7",
+    "def": "nl.patchkamer.mixer",
+    "version": "2.8.0",
+    "x": 3900,
+    "y": 0,
+    "state": {
+     "v": 2,
+     "nCh": 3,
+     "nGrp": 0,
+     "eq": 3,
+     "ch": [
+      {
+       "name": "Pad",
+       "trim": 0,
+       "eq3": [
+        0,
+        0,
+        0
+       ],
+       "send": 0.3,
+       "ret": 0.8,
+       "grp": 0,
+       "pan": 0,
+       "lvl": -7,
+       "mute": false,
+       "solo": false
+      },
+      {
+       "name": "Drone",
+       "trim": 0,
+       "eq3": [
+        0,
+        0,
+        0
+       ],
+       "send": 0.12,
+       "ret": 0.8,
+       "grp": 0,
+       "pan": 0,
+       "lvl": -10,
+       "mute": false,
+       "solo": false
+      },
+      {
+       "name": "Bell",
+       "trim": 0,
+       "eq3": [
+        0,
+        0,
+        0
+       ],
+       "send": 0.5,
+       "ret": 0.8,
+       "grp": 0,
+       "pan": 0.15,
+       "lvl": -6,
+       "mute": false,
+       "solo": false
+      }
+     ],
+     "master": {
+      "eq3": [
+       0,
+       0,
+       0
+      ],
+      "send": 0,
+      "ret": 0.8,
+      "lvl": 0
+     }
+    }
+   },
+   {
+    "id": "d8",
+    "def": "nl.patchkamer.masterchain",
+    "version": "1.17.1",
+    "x": 3900,
+    "y": 820,
+    "state": {
+     "profile": "transparent",
+     "target": -15.8,
+     "gain": 0.1,
+     "ceiling": -3.0,
+     "eq": true,
+     "low": 0.8,
+     "mid": -0.5,
+     "high": -0.91,
+     "compress": true,
+     "threshold": -13.5,
+     "ratio": 1.08,
+     "attack": 0.07,
+     "release": 1.0,
+     "knee": 16,
+     "makeup": 0.1,
+     "compMix": 0.6,
+     "limit": true
+    }
+   },
+   {
+    "id": "d9",
+    "def": "nl.patchkamer.speakers",
+    "version": "1.16.0",
+    "x": 3900,
+    "y": 1810,
+    "state": {
+     "lvl": 0.8
+    }
+   }
+  ],
+  "cables": [
+   {
+    "from": {
+     "id": "d1",
+     "port": "track1"
+    },
+    "to": {
+     "id": "d3",
+     "port": "pad"
+    },
+    "kind": "event"
+   },
+   {
+    "from": {
+     "id": "d1",
+     "port": "track2"
+    },
+    "to": {
+     "id": "d2",
+     "port": "notes"
+    },
+    "kind": "event"
+   },
+   {
+    "from": {
+     "id": "d1",
+     "port": "track3"
+    },
+    "to": {
+     "id": "d4",
+     "port": "notes"
+    },
+    "kind": "event"
+   },
+   {
+    "from": {
+     "id": "d3",
+     "port": "out"
+    },
+    "to": {
+     "id": "d7",
+     "port": "ch1"
+    },
+    "kind": "audio"
+   },
+   {
+    "from": {
+     "id": "d2",
+     "port": "out"
+    },
+    "to": {
+     "id": "d7",
+     "port": "ch2"
+    },
+    "kind": "audio"
+   },
+   {
+    "from": {
+     "id": "d4",
+     "port": "out"
+    },
+    "to": {
+     "id": "d7",
+     "port": "ch3"
+    },
+    "kind": "audio"
+   },
+   {
+    "from": {
+     "id": "d7",
+     "port": "s1"
+    },
+    "to": {
+     "id": "d6",
+     "port": "in"
+    },
+    "kind": "audio"
+   },
+   {
+    "from": {
+     "id": "d7",
+     "port": "s2"
+    },
+    "to": {
+     "id": "d6",
+     "port": "in"
+    },
+    "kind": "audio"
+   },
+   {
+    "from": {
+     "id": "d7",
+     "port": "s3"
+    },
+    "to": {
+     "id": "d6",
+     "port": "in"
+    },
+    "kind": "audio"
+   },
+   {
+    "from": {
+     "id": "d6",
+     "port": "out"
+    },
+    "to": {
+     "id": "d7",
+     "port": "r1"
+    },
+    "kind": "audio"
+   },
+   {
+    "from": {
+     "id": "d7",
+     "port": "out"
+    },
+    "to": {
+     "id": "d8",
+     "port": "in"
+    },
+    "kind": "audio"
+   },
+   {
+    "from": {
+     "id": "d8",
+     "port": "out"
+    },
+    "to": {
+     "id": "d9",
+     "port": "in"
+    },
+    "kind": "audio"
+   },
+   {
+    "from": {
+     "id": "d5",
+     "port": "mod"
+    },
+    "to": {
+     "id": "d3",
+     "port": "mod"
+    },
+    "kind": "mod"
+   },
+   {
+    "from": {
+     "id": "d5",
+     "port": "mod"
+    },
+    "to": {
+     "id": "d2",
+     "port": "mod"
+    },
+    "kind": "mod"
+   }
+  ]
+ }
+}

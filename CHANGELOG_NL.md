@@ -4,6 +4,11 @@
 
 Alle belangrijke wijzigingen in Patchkamer (de host en de desktop-app) per versie. Het versienummer staat in `patchkamer/version.json` en onder **Instellingen > Versie**. Oudere geschiedenis staat in het git-log.
 
+## 0.51.0 (2026-11-28)
+
+### Toegevoegd
+- **Drie starter-songs: Quiet Horizon (ambient), Low Light (deep house) en Quiet Harbor (ballad).** Nieuwe mappen `songs/ambient/`, `songs/deep-house/` en `songs/ballad/`, elk met een korte song die je opent, speelt en daarna stuk voor stuk vervangt — een snelle route van een lege werkruimte naar iets dat speelt. Op papier en met metingen gecontroleerd (`check-song.py`, geen clipping, geen NaN), niet beluisterd. Verwijzing naar de starter-songs toegevoegd aan het Songs-onderdeel van beide handleidingen en aan `songs/README.md`/`README_NL.md`.
+
 ## 0.50.2 (2026-11-28)
 
 ### Opgelost

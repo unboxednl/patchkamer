@@ -82,6 +82,16 @@ Six songs with a Clip Arranger for the structure, Pulse Drums or Drum Kit with a
 | [slow-horizon](progressive/slow-horizon.patchkamer-song.json) | progressive house and trance, 126 BPM, A minor | intro, bass in, build, three peaks around a long break, outro (224 bars, 7:07) |
 | [golden-hour-lights](pop/golden-hour-lights.patchkamer-song.json) | top 40 pop, 102 BPM, G major | intro, verse, chorus, verse, chorus, breakdown, final chorus, outro (80 bars, 3:08) |
 
+## Starter songs
+
+A quick route from an empty workspace to something that plays: open one of these, press **Start**, then swap out the devices one at a time for your own. Each style folder under `songs/` is building towards one of the 25 style guides in [styles/](styles/); these three are the first. Checked on paper and by measurement (levels, no clipping, every channel makes sound), **not listened to**.
+
+| File | Style | Structure |
+|---|---|---|
+| [quiet-horizon](ambient/quiet-horizon.patchkamer-song.json) | ambient, 64 BPM, C lydian | two-part intro, two-part main, two-part outro (48 bars, 3:00) |
+| [low-light](deep-house/low-light.patchkamer-song.json) | deep house, 120 BPM, A minor | intro, three-part main loop (twice), break, outro (72 bars, 2:24) |
+| [quiet-harbor](ballad/quiet-harbor.patchkamer-song.json) | ballad, 66 BPM, C major | intro, verse, chorus, verse, bridge, chorus, outro (48 bars, 2:55) |
+
 To compose your own song as an AI agent, start at [AGENTS.md](AGENTS.md) (in Dutch).
 
 ## License

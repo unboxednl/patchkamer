@@ -4,6 +4,11 @@
 
 All notable changes to Patchkamer (the host and the desktop app) per version. The version number is in `patchkamer/version.json` and shown under **Settings > Version**. Older history is in the git log.
 
+## 0.51.0 (2026-11-28)
+
+### Added
+- **Three starter songs: Quiet Horizon (ambient), Low Light (deep house) and Quiet Harbor (ballad).** New `songs/ambient/`, `songs/deep-house/` and `songs/ballad/` folders, each with a short song meant to be opened, played and then replaced piece by piece — a quick route from an empty workspace to something that plays. Checked on paper and by measurement (`check-song.py`, no clipping, no NaN), not listened to. A pointer to the starter songs was added to the Songs section of both user manuals and to `songs/README.md`/`README_NL.md`.
+
 ## 0.50.2 (2026-11-28)
 
 ### Fixed

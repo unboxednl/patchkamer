@@ -1,0 +1,4898 @@
+{
+ "format": "patchkamer-song",
+ "formatVersion": 1,
+ "title": "Low Light",
+ "author": "",
+ "license": "CC-BY-4.0",
+ "description": "A compact deep house starter song in A minor at 120 BPM (72 bars, about 2:24): a looping Am9-Dm9 groove on a drum kit, polyphonic chords and a round sub bass, with a sparse intro, a three-part main loop, a short break and a fading outro. Meant to be opened, played and then replaced piece by piece. Composed on paper from the repository's own tunes and presets and checked only with the measuring script; it has not been listened to.",
+ "created": "2026-11-28T00:00:00.000Z",
+ "patchkamer": "1.36",
+ "workspace": {
+  "format": "patchkamer-werkruimte",
+  "formatVersion": 1,
+  "name": "Low Light",
+  "defs": [],
+  "sources": [],
+  "bpm": 120,
+  "swing": 0,
+  "view": {
+   "x": 0,
+   "y": 0,
+   "scale": 1
+  },
+  "sections": [
+   {
+    "name": "1 · Sequencers",
+    "n": 1,
+    "color": "#e8ae61",
+    "alpha": 0.16,
+    "line": "solid",
+    "fs": 32,
+    "x": -28,
+    "y": -80,
+    "w": 1396,
+    "h": 1208,
+    "members": [
+     "d1"
+    ]
+   },
+   {
+    "name": "2 · Instruments",
+    "n": 2,
+    "color": "#4fd1c5",
+    "alpha": 0.16,
+    "line": "solid",
+    "fs": 32,
+    "x": 1422,
+    "y": -80,
+    "w": 1236,
+    "h": 3028,
+    "members": [
+     "d2",
+     "d3",
+     "d4"
+    ]
+   },
+   {
+    "name": "4 · Effects",
+    "n": 4,
+    "color": "#63b3ed",
+    "alpha": 0.16,
+    "line": "solid",
+    "fs": 32,
+    "x": 2722,
+    "y": -80,
+    "w": 776,
+    "h": 1200,
+    "members": [
+     "d5",
+     "d6"
+    ]
+   },
+   {
+    "name": "5 · Mix and master",
+    "n": 5,
+    "color": "#f6ad55",
+    "alpha": 0.16,
+    "line": "solid",
+    "fs": 32,
+    "x": 3572,
+    "y": -80,
+    "w": 756,
+    "h": 2158,
+    "members": [
+     "d7",
+     "d8",
+     "d9"
+    ]
+   }
+  ],
+  "devices": [
+   {
+    "id": "d1",
+    "def": "nl.patchkamer.cliparranger",
+    "version": "1.39.0",
+    "x": 0,
+    "y": 0,
+    "state": {
+     "title": "Low Light · A minor · 120 BPM",
+     "tracks": [
+      {
+       "name": "Drums",
+       "target": "Drum Kit",
+       "type": "drums",
+       "color": "#e8ae61",
+       "mute": false,
+       "solo": false,
+       "transpose": 0,
+       "velocity": 1,
+       "gate": 0.9,
+       "swing": 0,
+       "rowSwing": {
+        "42": 0.2,
+        "70": 0.2
+       },
+       "drumProtocol": "trig",
+       "rows": [
+        {
+         "name": "Kick",
+         "note": 36,
+         "lane": "ch1"
+        },
+        {
+         "name": "Rim",
+         "note": 37,
+         "lane": "ch2"
+        },
+        {
+         "name": "Closed hat",
+         "note": 42,
+         "lane": "ch3"
+        },
+        {
+         "name": "Conga",
+         "note": 64,
+         "lane": "ch4"
+        },
+        {
+         "name": "Shaker",
+         "note": 70,
+         "lane": "ch5"
+        },
+        {
+         "name": "Low tom",
+         "note": 45,
+         "lane": "ch6"
+        },
+        {
+         "name": "Mid tom",
+         "note": 47,
+         "lane": "ch7"
+        },
+        {
+         "name": "High tom",
+         "note": 50,
+         "lane": "ch8"
+        },
+        {
+         "name": "Rim 2",
+         "note": 37,
+         "lane": "ch9"
+        },
+        {
+         "name": "Crash",
+         "note": 49,
+         "lane": "ch10"
+        },
+        {
+         "name": "Ride",
+         "note": 51,
+         "lane": "ch11"
+        },
+        {
+         "name": "Shaker 2",
+         "note": 70,
+         "lane": "ch12"
+        },
+        {
+         "name": "Tambourine",
+         "note": 54,
+         "lane": "ch13"
+        },
+        {
+         "name": "Conga 2",
+         "note": 64,
+         "lane": "ch14"
+        },
+        {
+         "name": "Bongo",
+         "note": 60,
+         "lane": "ch15"
+        },
+        {
+         "name": "Percussion",
+         "note": 75,
+         "lane": "ch16"
+        }
+       ],
+       "clips": [
+        {
+         "name": "Intro",
+         "bars": 1,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 0,
+           "note": 36,
+           "len": 2,
+           "vel": 0.75,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 1,
+           "step": 4,
+           "note": 36,
+           "len": 2,
+           "vel": 0.7,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 2,
+           "step": 8,
+           "note": 36,
+           "len": 2,
+           "vel": 0.68,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 3,
+           "step": 12,
+           "note": 36,
+           "len": 2,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 4,
+           "step": 2,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 5,
+           "step": 6,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 6,
+           "step": 10,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 7,
+           "step": 14,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          }
+         ],
+         "cc": []
+        },
+        {
+         "name": "Main A",
+         "bars": 1,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 0,
+           "note": 36,
+           "len": 2,
+           "vel": 1.0,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 1,
+           "step": 4,
+           "note": 36,
+           "len": 2,
+           "vel": 0.95,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 2,
+           "step": 8,
+           "note": 36,
+           "len": 2,
+           "vel": 0.93,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 3,
+           "step": 12,
+           "note": 36,
+           "len": 2,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 4,
+           "step": 4,
+           "note": 37,
+           "len": 2,
+           "vel": 0.7,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 1
+          },
+          {
+           "id": 5,
+           "step": 12,
+           "note": 37,
+           "len": 2,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 1
+          },
+          {
+           "id": 6,
+           "step": 0,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 7,
+           "step": 2,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 8,
+           "step": 4,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 9,
+           "step": 6,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 10,
+           "step": 8,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 11,
+           "step": 10,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 12,
+           "step": 12,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 13,
+           "step": 14,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 14,
+           "step": 2,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 15,
+           "step": 5,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 16,
+           "step": 8,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 17,
+           "step": 11,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 18,
+           "step": 14,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          }
+         ],
+         "cc": []
+        },
+        {
+         "name": "Main B",
+         "bars": 1,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 0,
+           "note": 36,
+           "len": 2,
+           "vel": 1.0,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 1,
+           "step": 4,
+           "note": 36,
+           "len": 2,
+           "vel": 0.95,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 2,
+           "step": 8,
+           "note": 36,
+           "len": 2,
+           "vel": 0.93,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 3,
+           "step": 12,
+           "note": 36,
+           "len": 2,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 4,
+           "step": 4,
+           "note": 37,
+           "len": 2,
+           "vel": 0.7,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 1
+          },
+          {
+           "id": 5,
+           "step": 12,
+           "note": 37,
+           "len": 2,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 1
+          },
+          {
+           "id": 6,
+           "step": 0,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 7,
+           "step": 2,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 8,
+           "step": 4,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 9,
+           "step": 6,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 10,
+           "step": 8,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 11,
+           "step": 10,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 12,
+           "step": 12,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 13,
+           "step": 14,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 14,
+           "step": 2,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 15,
+           "step": 5,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 16,
+           "step": 8,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 17,
+           "step": 11,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 18,
+           "step": 14,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 19,
+           "step": 0,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 20,
+           "step": 2,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 21,
+           "step": 3,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 22,
+           "step": 5,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 23,
+           "step": 6,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 24,
+           "step": 8,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 25,
+           "step": 10,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 26,
+           "step": 11,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 27,
+           "step": 13,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 28,
+           "step": 14,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          }
+         ],
+         "cc": []
+        },
+        {
+         "name": "Main C",
+         "bars": 8,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 30,
+           "step": 0,
+           "note": 36,
+           "len": 2,
+           "vel": 1.0,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 31,
+           "step": 4,
+           "note": 36,
+           "len": 2,
+           "vel": 0.95,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 32,
+           "step": 8,
+           "note": 36,
+           "len": 2,
+           "vel": 0.93,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 33,
+           "step": 12,
+           "note": 36,
+           "len": 2,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 34,
+           "step": 14,
+           "note": 36,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 35,
+           "step": 4,
+           "note": 37,
+           "len": 2,
+           "vel": 0.7,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 1
+          },
+          {
+           "id": 36,
+           "step": 12,
+           "note": 37,
+           "len": 2,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 1
+          },
+          {
+           "id": 37,
+           "step": 0,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 38,
+           "step": 2,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 39,
+           "step": 4,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 40,
+           "step": 6,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 41,
+           "step": 8,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 42,
+           "step": 10,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 43,
+           "step": 12,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 44,
+           "step": 14,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 45,
+           "step": 2,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 46,
+           "step": 5,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 47,
+           "step": 8,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 48,
+           "step": 11,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 49,
+           "step": 14,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 50,
+           "step": 0,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 51,
+           "step": 2,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 52,
+           "step": 3,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 53,
+           "step": 5,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 54,
+           "step": 6,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 55,
+           "step": 8,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 56,
+           "step": 10,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 57,
+           "step": 11,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 58,
+           "step": 13,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 59,
+           "step": 14,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 30,
+           "step": 16,
+           "note": 36,
+           "len": 2,
+           "vel": 1.0,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 31,
+           "step": 20,
+           "note": 36,
+           "len": 2,
+           "vel": 0.95,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 32,
+           "step": 24,
+           "note": 36,
+           "len": 2,
+           "vel": 0.93,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 33,
+           "step": 28,
+           "note": 36,
+           "len": 2,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 34,
+           "step": 30,
+           "note": 36,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 35,
+           "step": 20,
+           "note": 37,
+           "len": 2,
+           "vel": 0.7,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 1
+          },
+          {
+           "id": 36,
+           "step": 28,
+           "note": 37,
+           "len": 2,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 1
+          },
+          {
+           "id": 37,
+           "step": 16,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 38,
+           "step": 18,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 39,
+           "step": 20,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 40,
+           "step": 22,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 41,
+           "step": 24,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 42,
+           "step": 26,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 43,
+           "step": 28,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 44,
+           "step": 30,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 45,
+           "step": 18,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 46,
+           "step": 21,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 47,
+           "step": 24,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 48,
+           "step": 27,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 49,
+           "step": 30,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 50,
+           "step": 16,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 51,
+           "step": 18,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 52,
+           "step": 19,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 53,
+           "step": 21,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 54,
+           "step": 22,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 55,
+           "step": 24,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 56,
+           "step": 26,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 57,
+           "step": 27,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 58,
+           "step": 29,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 59,
+           "step": 30,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 30,
+           "step": 32,
+           "note": 36,
+           "len": 2,
+           "vel": 1.0,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 31,
+           "step": 36,
+           "note": 36,
+           "len": 2,
+           "vel": 0.95,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 32,
+           "step": 40,
+           "note": 36,
+           "len": 2,
+           "vel": 0.93,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 33,
+           "step": 44,
+           "note": 36,
+           "len": 2,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 34,
+           "step": 46,
+           "note": 36,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 35,
+           "step": 36,
+           "note": 37,
+           "len": 2,
+           "vel": 0.7,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 1
+          },
+          {
+           "id": 36,
+           "step": 44,
+           "note": 37,
+           "len": 2,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 1
+          },
+          {
+           "id": 37,
+           "step": 32,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 38,
+           "step": 34,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 39,
+           "step": 36,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 40,
+           "step": 38,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 41,
+           "step": 40,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 42,
+           "step": 42,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 43,
+           "step": 44,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 44,
+           "step": 46,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 45,
+           "step": 34,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 46,
+           "step": 37,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 47,
+           "step": 40,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 48,
+           "step": 43,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 49,
+           "step": 46,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 50,
+           "step": 32,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 51,
+           "step": 34,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 52,
+           "step": 35,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 53,
+           "step": 37,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 54,
+           "step": 38,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 55,
+           "step": 40,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 56,
+           "step": 42,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 57,
+           "step": 43,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 58,
+           "step": 45,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 59,
+           "step": 46,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 30,
+           "step": 48,
+           "note": 36,
+           "len": 2,
+           "vel": 1.0,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 31,
+           "step": 52,
+           "note": 36,
+           "len": 2,
+           "vel": 0.95,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 32,
+           "step": 56,
+           "note": 36,
+           "len": 2,
+           "vel": 0.93,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 33,
+           "step": 60,
+           "note": 36,
+           "len": 2,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 34,
+           "step": 62,
+           "note": 36,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 35,
+           "step": 52,
+           "note": 37,
+           "len": 2,
+           "vel": 0.7,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 1
+          },
+          {
+           "id": 36,
+           "step": 60,
+           "note": 37,
+           "len": 2,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 1
+          },
+          {
+           "id": 37,
+           "step": 48,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 38,
+           "step": 50,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 39,
+           "step": 52,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 40,
+           "step": 54,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 41,
+           "step": 56,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 42,
+           "step": 58,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 43,
+           "step": 60,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 44,
+           "step": 62,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 45,
+           "step": 50,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 46,
+           "step": 53,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 47,
+           "step": 56,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 48,
+           "step": 59,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 49,
+           "step": 62,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 50,
+           "step": 48,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 51,
+           "step": 50,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 52,
+           "step": 51,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 53,
+           "step": 53,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 54,
+           "step": 54,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 55,
+           "step": 56,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 56,
+           "step": 58,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 57,
+           "step": 59,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 58,
+           "step": 61,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 59,
+           "step": 62,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 30,
+           "step": 64,
+           "note": 36,
+           "len": 2,
+           "vel": 1.0,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 31,
+           "step": 68,
+           "note": 36,
+           "len": 2,
+           "vel": 0.95,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 32,
+           "step": 72,
+           "note": 36,
+           "len": 2,
+           "vel": 0.93,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 33,
+           "step": 76,
+           "note": 36,
+           "len": 2,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 34,
+           "step": 78,
+           "note": 36,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 35,
+           "step": 68,
+           "note": 37,
+           "len": 2,
+           "vel": 0.7,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 1
+          },
+          {
+           "id": 36,
+           "step": 76,
+           "note": 37,
+           "len": 2,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 1
+          },
+          {
+           "id": 37,
+           "step": 64,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 38,
+           "step": 66,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 39,
+           "step": 68,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 40,
+           "step": 70,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 41,
+           "step": 72,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 42,
+           "step": 74,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 43,
+           "step": 76,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 44,
+           "step": 78,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 45,
+           "step": 66,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 46,
+           "step": 69,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 47,
+           "step": 72,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 48,
+           "step": 75,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 49,
+           "step": 78,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 50,
+           "step": 64,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 51,
+           "step": 66,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 52,
+           "step": 67,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 53,
+           "step": 69,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 54,
+           "step": 70,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 55,
+           "step": 72,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 56,
+           "step": 74,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 57,
+           "step": 75,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 58,
+           "step": 77,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 59,
+           "step": 78,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 30,
+           "step": 80,
+           "note": 36,
+           "len": 2,
+           "vel": 1.0,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 31,
+           "step": 84,
+           "note": 36,
+           "len": 2,
+           "vel": 0.95,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 32,
+           "step": 88,
+           "note": 36,
+           "len": 2,
+           "vel": 0.93,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 33,
+           "step": 92,
+           "note": 36,
+           "len": 2,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 34,
+           "step": 94,
+           "note": 36,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 35,
+           "step": 84,
+           "note": 37,
+           "len": 2,
+           "vel": 0.7,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 1
+          },
+          {
+           "id": 36,
+           "step": 92,
+           "note": 37,
+           "len": 2,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 1
+          },
+          {
+           "id": 37,
+           "step": 80,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 38,
+           "step": 82,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 39,
+           "step": 84,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 40,
+           "step": 86,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 41,
+           "step": 88,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 42,
+           "step": 90,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 43,
+           "step": 92,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 44,
+           "step": 94,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 45,
+           "step": 82,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 46,
+           "step": 85,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 47,
+           "step": 88,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 48,
+           "step": 91,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 49,
+           "step": 94,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 50,
+           "step": 80,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 51,
+           "step": 82,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 52,
+           "step": 83,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 53,
+           "step": 85,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 54,
+           "step": 86,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 55,
+           "step": 88,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 56,
+           "step": 90,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 57,
+           "step": 91,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 58,
+           "step": 93,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 59,
+           "step": 94,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 30,
+           "step": 96,
+           "note": 36,
+           "len": 2,
+           "vel": 1.0,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 31,
+           "step": 100,
+           "note": 36,
+           "len": 2,
+           "vel": 0.95,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 32,
+           "step": 104,
+           "note": 36,
+           "len": 2,
+           "vel": 0.93,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 33,
+           "step": 108,
+           "note": 36,
+           "len": 2,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 34,
+           "step": 110,
+           "note": 36,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 0
+          },
+          {
+           "id": 35,
+           "step": 100,
+           "note": 37,
+           "len": 2,
+           "vel": 0.7,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 1
+          },
+          {
+           "id": 36,
+           "step": 108,
+           "note": 37,
+           "len": 2,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 1
+          },
+          {
+           "id": 37,
+           "step": 96,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 38,
+           "step": 98,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 39,
+           "step": 100,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 40,
+           "step": 102,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 41,
+           "step": 104,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 42,
+           "step": 106,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 43,
+           "step": 108,
+           "note": 42,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 44,
+           "step": 110,
+           "note": 42,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 45,
+           "step": 98,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 46,
+           "step": 101,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 47,
+           "step": 104,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 48,
+           "step": 107,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 49,
+           "step": 110,
+           "note": 64,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 3
+          },
+          {
+           "id": 50,
+           "step": 96,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 51,
+           "step": 98,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 52,
+           "step": 99,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 53,
+           "step": 101,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 54,
+           "step": 102,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 55,
+           "step": 104,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 56,
+           "step": 106,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 57,
+           "step": 107,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 58,
+           "step": 109,
+           "note": 70,
+           "len": 1,
+           "vel": 0.5,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 59,
+           "step": 110,
+           "note": 70,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 8,
+           "step": 112,
+           "note": 42,
+           "len": 1,
+           "vel": 0.35,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 9,
+           "step": 116,
+           "note": 42,
+           "len": 1,
+           "vel": 0.32,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 10,
+           "step": 120,
+           "note": 42,
+           "len": 1,
+           "vel": 0.33,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 11,
+           "step": 124,
+           "note": 42,
+           "len": 1,
+           "vel": 0.3,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 2
+          },
+          {
+           "id": 12,
+           "step": 114,
+           "note": 70,
+           "len": 1,
+           "vel": 0.22,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 13,
+           "step": 118,
+           "note": 70,
+           "len": 1,
+           "vel": 0.22,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 14,
+           "step": 122,
+           "note": 70,
+           "len": 1,
+           "vel": 0.22,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          },
+          {
+           "id": 15,
+           "step": 126,
+           "note": 70,
+           "len": 1,
+           "vel": 0.22,
+           "prob": 1,
+           "ratchet": 1,
+           "row": 4
+          }
+         ],
+         "cc": []
+        },
+        {
+         "name": "Break",
+         "bars": 1,
+         "grid": 16,
+         "notes": [],
+         "cc": []
+        },
+        {
+         "name": "Outro",
+         "bars": 1,
+         "grid": 16,
+         "notes": [],
+         "cc": []
+        }
+       ]
+      },
+      {
+       "name": "Chords",
+       "target": "Chord Poly",
+       "type": "notes",
+       "color": "#89b6ea",
+       "mute": false,
+       "solo": false,
+       "transpose": 0,
+       "velocity": 1,
+       "gate": 1,
+       "swing": 0,
+       "clips": [
+        {
+         "name": "Intro",
+         "bars": 8,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 0,
+           "note": 57,
+           "len": 32,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 1,
+           "step": 32,
+           "note": 50,
+           "len": 32,
+           "vel": 0.38,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 2,
+           "step": 64,
+           "note": 57,
+           "len": 32,
+           "vel": 0.42,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 3,
+           "step": 96,
+           "note": 50,
+           "len": 32,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1
+          }
+         ],
+         "cc": []
+        },
+        {
+         "name": "Main A",
+         "bars": 8,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 0,
+           "note": 57,
+           "len": 32,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 1,
+           "step": 32,
+           "note": 50,
+           "len": 32,
+           "vel": 0.6,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 2,
+           "step": 64,
+           "note": 57,
+           "len": 32,
+           "vel": 0.68,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 3,
+           "step": 96,
+           "note": 50,
+           "len": 32,
+           "vel": 0.62,
+           "prob": 1,
+           "ratchet": 1
+          }
+         ],
+         "cc": []
+        },
+        {
+         "name": "Main B",
+         "bars": 8,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 0,
+           "note": 57,
+           "len": 32,
+           "vel": 0.68,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 1,
+           "step": 32,
+           "note": 50,
+           "len": 32,
+           "vel": 0.63,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 2,
+           "step": 64,
+           "note": 57,
+           "len": 32,
+           "vel": 0.7,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 3,
+           "step": 96,
+           "note": 50,
+           "len": 32,
+           "vel": 0.64,
+           "prob": 1,
+           "ratchet": 1
+          }
+         ],
+         "cc": []
+        },
+        {
+         "name": "Main C",
+         "bars": 8,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 0,
+           "note": 57,
+           "len": 32,
+           "vel": 0.7,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 1,
+           "step": 32,
+           "note": 50,
+           "len": 32,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 2,
+           "step": 64,
+           "note": 57,
+           "len": 32,
+           "vel": 0.72,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 3,
+           "step": 96,
+           "note": 50,
+           "len": 32,
+           "vel": 0.66,
+           "prob": 1,
+           "ratchet": 1
+          }
+         ],
+         "cc": []
+        },
+        {
+         "name": "Break",
+         "bars": 8,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 0,
+           "note": 57,
+           "len": 64,
+           "vel": 0.45,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 1,
+           "step": 64,
+           "note": 50,
+           "len": 64,
+           "vel": 0.45,
+           "prob": 1,
+           "ratchet": 1
+          }
+         ],
+         "cc": []
+        },
+        {
+         "name": "Outro",
+         "bars": 8,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 0,
+           "note": 57,
+           "len": 128,
+           "vel": 0.35,
+           "prob": 1,
+           "ratchet": 1
+          }
+         ],
+         "cc": []
+        }
+       ]
+      },
+      {
+       "name": "Bass",
+       "target": "Low Bass",
+       "type": "notes",
+       "color": "#80c9af",
+       "mute": false,
+       "solo": false,
+       "transpose": 0,
+       "velocity": 1,
+       "gate": 0.85,
+       "swing": 0,
+       "clips": [
+        {
+         "name": "Intro",
+         "bars": 8,
+         "grid": 16,
+         "notes": [],
+         "cc": []
+        },
+        {
+         "name": "Main A",
+         "bars": 8,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 0,
+           "note": 33,
+           "len": 3,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 1,
+           "step": 3,
+           "note": 33,
+           "len": 3,
+           "vel": 0.6,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 2,
+           "step": 8,
+           "note": 40,
+           "len": 2,
+           "vel": 0.75,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 3,
+           "step": 11,
+           "note": 36,
+           "len": 3,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 4,
+           "step": 16,
+           "note": 33,
+           "len": 3,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 5,
+           "step": 19,
+           "note": 33,
+           "len": 3,
+           "vel": 0.6,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 6,
+           "step": 24,
+           "note": 40,
+           "len": 2,
+           "vel": 0.75,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 7,
+           "step": 27,
+           "note": 36,
+           "len": 3,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 8,
+           "step": 32,
+           "note": 38,
+           "len": 3,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 9,
+           "step": 35,
+           "note": 38,
+           "len": 3,
+           "vel": 0.6,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 10,
+           "step": 40,
+           "note": 45,
+           "len": 2,
+           "vel": 0.75,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 11,
+           "step": 43,
+           "note": 41,
+           "len": 3,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 12,
+           "step": 48,
+           "note": 38,
+           "len": 3,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 13,
+           "step": 51,
+           "note": 38,
+           "len": 3,
+           "vel": 0.6,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 14,
+           "step": 56,
+           "note": 45,
+           "len": 2,
+           "vel": 0.75,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 15,
+           "step": 59,
+           "note": 41,
+           "len": 3,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 16,
+           "step": 64,
+           "note": 33,
+           "len": 3,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 17,
+           "step": 67,
+           "note": 33,
+           "len": 3,
+           "vel": 0.6,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 18,
+           "step": 72,
+           "note": 40,
+           "len": 2,
+           "vel": 0.75,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 19,
+           "step": 75,
+           "note": 36,
+           "len": 3,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 20,
+           "step": 80,
+           "note": 33,
+           "len": 3,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 21,
+           "step": 83,
+           "note": 33,
+           "len": 3,
+           "vel": 0.6,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 22,
+           "step": 88,
+           "note": 40,
+           "len": 2,
+           "vel": 0.75,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 23,
+           "step": 91,
+           "note": 36,
+           "len": 3,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 24,
+           "step": 96,
+           "note": 38,
+           "len": 3,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 25,
+           "step": 99,
+           "note": 38,
+           "len": 3,
+           "vel": 0.6,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 26,
+           "step": 104,
+           "note": 45,
+           "len": 2,
+           "vel": 0.75,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 27,
+           "step": 107,
+           "note": 41,
+           "len": 3,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 28,
+           "step": 112,
+           "note": 38,
+           "len": 3,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 29,
+           "step": 115,
+           "note": 38,
+           "len": 3,
+           "vel": 0.6,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 30,
+           "step": 120,
+           "note": 45,
+           "len": 2,
+           "vel": 0.75,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 31,
+           "step": 123,
+           "note": 41,
+           "len": 3,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          }
+         ],
+         "cc": []
+        },
+        {
+         "name": "Main B",
+         "bars": 8,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 0,
+           "note": 33,
+           "len": 3,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 1,
+           "step": 3,
+           "note": 33,
+           "len": 3,
+           "vel": 0.6,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 2,
+           "step": 8,
+           "note": 40,
+           "len": 2,
+           "vel": 0.75,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 3,
+           "step": 11,
+           "note": 36,
+           "len": 3,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 4,
+           "step": 14,
+           "note": 45,
+           "len": 1,
+           "vel": 0.45,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 5,
+           "step": 16,
+           "note": 33,
+           "len": 3,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 6,
+           "step": 19,
+           "note": 33,
+           "len": 3,
+           "vel": 0.6,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 7,
+           "step": 24,
+           "note": 40,
+           "len": 2,
+           "vel": 0.75,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 8,
+           "step": 27,
+           "note": 36,
+           "len": 3,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 9,
+           "step": 30,
+           "note": 45,
+           "len": 1,
+           "vel": 0.45,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 10,
+           "step": 32,
+           "note": 38,
+           "len": 3,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 11,
+           "step": 35,
+           "note": 38,
+           "len": 3,
+           "vel": 0.6,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 12,
+           "step": 40,
+           "note": 45,
+           "len": 2,
+           "vel": 0.75,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 13,
+           "step": 43,
+           "note": 41,
+           "len": 3,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 14,
+           "step": 48,
+           "note": 38,
+           "len": 3,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 15,
+           "step": 51,
+           "note": 38,
+           "len": 3,
+           "vel": 0.6,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 16,
+           "step": 56,
+           "note": 45,
+           "len": 2,
+           "vel": 0.75,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 17,
+           "step": 59,
+           "note": 41,
+           "len": 3,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 18,
+           "step": 64,
+           "note": 33,
+           "len": 3,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 19,
+           "step": 67,
+           "note": 33,
+           "len": 3,
+           "vel": 0.6,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 20,
+           "step": 72,
+           "note": 40,
+           "len": 2,
+           "vel": 0.75,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 21,
+           "step": 75,
+           "note": 36,
+           "len": 3,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 22,
+           "step": 78,
+           "note": 45,
+           "len": 1,
+           "vel": 0.45,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 23,
+           "step": 80,
+           "note": 33,
+           "len": 3,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 24,
+           "step": 83,
+           "note": 33,
+           "len": 3,
+           "vel": 0.6,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 25,
+           "step": 88,
+           "note": 40,
+           "len": 2,
+           "vel": 0.75,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 26,
+           "step": 91,
+           "note": 36,
+           "len": 3,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 27,
+           "step": 94,
+           "note": 45,
+           "len": 1,
+           "vel": 0.45,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 28,
+           "step": 96,
+           "note": 38,
+           "len": 3,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 29,
+           "step": 99,
+           "note": 38,
+           "len": 3,
+           "vel": 0.6,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 30,
+           "step": 104,
+           "note": 45,
+           "len": 2,
+           "vel": 0.75,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 31,
+           "step": 107,
+           "note": 41,
+           "len": 3,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 32,
+           "step": 112,
+           "note": 38,
+           "len": 3,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 33,
+           "step": 115,
+           "note": 38,
+           "len": 3,
+           "vel": 0.6,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 34,
+           "step": 120,
+           "note": 45,
+           "len": 2,
+           "vel": 0.75,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 35,
+           "step": 123,
+           "note": 41,
+           "len": 3,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          }
+         ],
+         "cc": []
+        },
+        {
+         "name": "Main C",
+         "bars": 8,
+         "grid": 16,
+         "notes": [
+          {
+           "id": 0,
+           "step": 0,
+           "note": 33,
+           "len": 3,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 1,
+           "step": 3,
+           "note": 33,
+           "len": 3,
+           "vel": 0.6,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 2,
+           "step": 6,
+           "note": 36,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 3,
+           "step": 8,
+           "note": 40,
+           "len": 2,
+           "vel": 0.75,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 4,
+           "step": 11,
+           "note": 36,
+           "len": 3,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 5,
+           "step": 14,
+           "note": 45,
+           "len": 1,
+           "vel": 0.45,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 6,
+           "step": 16,
+           "note": 33,
+           "len": 3,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 7,
+           "step": 19,
+           "note": 33,
+           "len": 3,
+           "vel": 0.6,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 8,
+           "step": 22,
+           "note": 36,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 9,
+           "step": 24,
+           "note": 40,
+           "len": 2,
+           "vel": 0.75,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 10,
+           "step": 27,
+           "note": 36,
+           "len": 3,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 11,
+           "step": 30,
+           "note": 45,
+           "len": 1,
+           "vel": 0.45,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 12,
+           "step": 32,
+           "note": 38,
+           "len": 3,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 13,
+           "step": 35,
+           "note": 38,
+           "len": 3,
+           "vel": 0.6,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 14,
+           "step": 38,
+           "note": 41,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 15,
+           "step": 40,
+           "note": 45,
+           "len": 2,
+           "vel": 0.75,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 16,
+           "step": 43,
+           "note": 41,
+           "len": 3,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 17,
+           "step": 48,
+           "note": 38,
+           "len": 3,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 18,
+           "step": 51,
+           "note": 38,
+           "len": 3,
+           "vel": 0.6,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 19,
+           "step": 54,
+           "note": 41,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 20,
+           "step": 56,
+           "note": 45,
+           "len": 2,
+           "vel": 0.75,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 21,
+           "step": 59,
+           "note": 41,
+           "len": 3,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 22,
+           "step": 64,
+           "note": 33,
+           "len": 3,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 23,
+           "step": 67,
+           "note": 33,
+           "len": 3,
+           "vel": 0.6,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 24,
+           "step": 70,
+           "note": 36,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 25,
+           "step": 72,
+           "note": 40,
+           "len": 2,
+           "vel": 0.75,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 26,
+           "step": 75,
+           "note": 36,
+           "len": 3,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 27,
+           "step": 78,
+           "note": 45,
+           "len": 1,
+           "vel": 0.45,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 28,
+           "step": 80,
+           "note": 33,
+           "len": 3,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 29,
+           "step": 83,
+           "note": 33,
+           "len": 3,
+           "vel": 0.6,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 30,
+           "step": 86,
+           "note": 36,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 31,
+           "step": 88,
+           "note": 40,
+           "len": 2,
+           "vel": 0.75,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 32,
+           "step": 91,
+           "note": 36,
+           "len": 3,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 33,
+           "step": 94,
+           "note": 45,
+           "len": 1,
+           "vel": 0.45,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 34,
+           "step": 96,
+           "note": 38,
+           "len": 3,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 35,
+           "step": 99,
+           "note": 38,
+           "len": 3,
+           "vel": 0.6,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 36,
+           "step": 102,
+           "note": 41,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 37,
+           "step": 104,
+           "note": 45,
+           "len": 2,
+           "vel": 0.75,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 38,
+           "step": 107,
+           "note": 41,
+           "len": 3,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 39,
+           "step": 112,
+           "note": 38,
+           "len": 3,
+           "vel": 0.9,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 40,
+           "step": 115,
+           "note": 38,
+           "len": 3,
+           "vel": 0.6,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 41,
+           "step": 118,
+           "note": 41,
+           "len": 1,
+           "vel": 0.4,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 42,
+           "step": 120,
+           "note": 45,
+           "len": 2,
+           "vel": 0.75,
+           "prob": 1,
+           "ratchet": 1
+          },
+          {
+           "id": 43,
+           "step": 123,
+           "note": 41,
+           "len": 3,
+           "vel": 0.65,
+           "prob": 1,
+           "ratchet": 1
+          }
+         ],
+         "cc": []
+        },
+        {
+         "name": "Break",
+         "bars": 8,
+         "grid": 16,
+         "notes": [],
+         "cc": []
+        },
+        {
+         "name": "Outro",
+         "bars": 8,
+         "grid": 16,
+         "notes": [],
+         "cc": []
+        }
+       ]
+      }
+     ],
+     "scenes": [
+      {
+       "name": "Intro"
+      },
+      {
+       "name": "Main A"
+      },
+      {
+       "name": "Main B"
+      },
+      {
+       "name": "Main C"
+      },
+      {
+       "name": "Break"
+      },
+      {
+       "name": "Outro"
+      }
+     ],
+     "arrangement": [
+      {
+       "scene": 0,
+       "bars": 8,
+       "repeats": 1
+      },
+      {
+       "scene": 1,
+       "bars": 8,
+       "repeats": 1
+      },
+      {
+       "scene": 2,
+       "bars": 8,
+       "repeats": 1
+      },
+      {
+       "scene": 3,
+       "bars": 8,
+       "repeats": 1
+      },
+      {
+       "scene": 1,
+       "bars": 8,
+       "repeats": 1
+      },
+      {
+       "scene": 2,
+       "bars": 8,
+       "repeats": 1
+      },
+      {
+       "scene": 3,
+       "bars": 8,
+       "repeats": 1
+      },
+      {
+       "scene": 4,
+       "bars": 8,
+       "repeats": 1
+      },
+      {
+       "scene": 5,
+       "bars": 8,
+       "repeats": 1
+      }
+     ],
+     "mode": "song",
+     "songLoop": true,
+     "armed": true
+    }
+   },
+   {
+    "id": "d2",
+    "def": "nl.patchkamer.drumkit",
+    "version": "1.19.3",
+    "x": 1450,
+    "y": 0,
+    "state": {
+     "kit": "Custom",
+     "channels": [
+      {
+       "type": "kick",
+       "model": "Deep",
+       "level": 0.9,
+       "decay": 0.5,
+       "steps": [
+        [
+         {
+          "v": 1.0
+         },
+         null,
+         null,
+         null,
+         {
+          "v": 1.0
+         },
+         null,
+         null,
+         null,
+         {
+          "v": 1.0
+         },
+         null,
+         null,
+         null,
+         {
+          "v": 1.0
+         },
+         null,
+         null,
+         null
+        ]
+       ],
+       "tune": -20,
+       "drive": 0.3,
+       "noise": 0.4
+      },
+      {
+       "type": "rim",
+       "model": "Lo-fi",
+       "level": 0.6,
+       "pan": 0.1,
+       "steps": [
+        [
+         null,
+         null,
+         null,
+         null,
+         {
+          "v": 0.85
+         },
+         null,
+         null,
+         null,
+         null,
+         null,
+         null,
+         null,
+         {
+          "v": 0.85
+         },
+         null,
+         null,
+         null
+        ]
+       ]
+      },
+      {
+       "type": "closedhat",
+       "model": "Lo-fi",
+       "level": 0.4,
+       "pan": 0.2,
+       "steps": [
+        [
+         {
+          "v": 0.85
+         },
+         null,
+         {
+          "v": 0.55
+         },
+         null,
+         {
+          "v": 0.85
+         },
+         null,
+         {
+          "v": 0.55
+         },
+         null,
+         {
+          "v": 0.85
+         },
+         null,
+         {
+          "v": 0.55
+         },
+         null,
+         {
+          "v": 0.85
+         },
+         null,
+         {
+          "v": 0.55
+         },
+         null
+        ]
+       ]
+      },
+      {
+       "type": "conga",
+       "model": "Deep",
+       "level": 0.5,
+       "pan": -0.25,
+       "steps": [
+        [
+         null,
+         null,
+         {
+          "v": 0.85
+         },
+         null,
+         null,
+         {
+          "v": 0.85
+         },
+         null,
+         null,
+         {
+          "v": 0.85
+         },
+         null,
+         null,
+         {
+          "v": 0.85
+         },
+         null,
+         null,
+         {
+          "v": 0.85
+         },
+         null
+        ]
+       ]
+      },
+      {
+       "type": "shaker",
+       "model": "Lo-fi",
+       "level": 0.3,
+       "pan": 0.3,
+       "steps": [
+        [
+         null,
+         {
+          "v": 0.55
+         },
+         null,
+         {
+          "v": 0.55
+         },
+         null,
+         {
+          "v": 0.55
+         },
+         null,
+         {
+          "v": 0.55
+         },
+         null,
+         {
+          "v": 0.55
+         },
+         null,
+         {
+          "v": 0.55
+         },
+         null,
+         {
+          "v": 0.55
+         },
+         null,
+         {
+          "v": 0.55
+         }
+        ]
+       ]
+      }
+     ],
+     "length": 16,
+     "master": 0.5306,
+     "run": false
+    }
+   },
+   {
+    "id": "d3",
+    "def": "nl.patchkamer.chordpoly",
+    "version": "1.14.1",
+    "x": 1450,
+    "y": 1650,
+    "state": {
+     "cutoff": 1800,
+     "resonance": 0.8,
+     "env": 1.2,
+     "detune": 10,
+     "sub": 0.1,
+     "attack": 0.01,
+     "decay": 0.6,
+     "sustain": 0.4,
+     "release": 0.5,
+     "chorus": 0.5,
+     "width": 0.9,
+     "drive": 0.15,
+     "transpose": 0,
+     "level": 0.953,
+     "wave": "sawtooth",
+     "chord": "memory",
+     "memory": "0,3,7,10,14"
+    }
+   },
+   {
+    "id": "d4",
+    "def": "nl.patchkamer.lowbass",
+    "version": "1.14.0",
+    "x": 1450,
+    "y": 2300,
+    "state": {
+     "cutoff": 330,
+     "resonance": 1.5,
+     "sub": 0.6,
+     "detune": 2,
+     "drive": 1.5,
+     "fm": 0,
+     "env": 1.5,
+     "glide": 0.04,
+     "attack": 0.008,
+     "decay": 0.3,
+     "sustain": 0.7,
+     "release": 0.2,
+     "accent": 0.4,
+     "level": 0.61,
+     "bend": 0,
+     "wave": "triangle",
+     "legato": false,
+     "preset": "Custom"
+    }
+   },
+   {
+    "id": "d5",
+    "def": "nl.patchkamer.pump",
+    "version": "1.14.2",
+    "x": 2750,
+    "y": 0,
+    "state": {
+     "depth": 0.45,
+     "rel": 180,
+     "att": 8,
+     "hold": 0,
+     "curve": 0.3,
+     "thr": -24,
+     "ratio": 6,
+     "scfreq": 150,
+     "xo": 120,
+     "mix": 1,
+     "makeup": 0,
+     "tail": 1,
+     "mode": "klok",
+     "div": "4",
+     "band": "alles",
+     "scf": "lp",
+     "relSync": true,
+     "on": true,
+     "preset": "Custom"
+    }
+   },
+   {
+    "id": "d6",
+    "def": "nl.patchkamer.room",
+    "version": "1.15.1",
+    "x": 2750,
+    "y": 800,
+    "state": {
+     "sync": true,
+     "time": 0.375,
+     "fb": 0.3,
+     "hp": 200,
+     "dsend": 0,
+     "size": 3.5,
+     "tone": 4000,
+     "wet": 0.3
+    }
+   },
+   {
+    "id": "d7",
+    "def": "nl.patchkamer.mixer",
+    "version": "2.8.0",
+    "x": 3600,
+    "y": 0,
+    "state": {
+     "nCh": 3,
+     "nGrp": 0,
+     "eq": 3,
+     "target": -18,
+     "auto": false,
+     "curve": 3,
+     "bundleAll": false,
+     "ch": [
+      {
+       "name": "Drums",
+       "trim": 0,
+       "eq3": [
+        0,
+        0,
+        0
+       ],
+       "send": 0,
+       "ret": 0.8,
+       "grp": 0,
+       "pan": 0,
+       "lvl": -6,
+       "mute": false,
+       "solo": false
+      },
+      {
+       "name": "Bass",
+       "trim": 0,
+       "eq3": [
+        0,
+        0,
+        0
+       ],
+       "send": 0,
+       "ret": 0.8,
+       "grp": 0,
+       "pan": 0,
+       "lvl": -7,
+       "mute": false,
+       "solo": false
+      },
+      {
+       "name": "Chords",
+       "trim": 0,
+       "eq3": [
+        0,
+        0,
+        0
+       ],
+       "send": 0.35,
+       "ret": 0.8,
+       "grp": 0,
+       "pan": 0,
+       "lvl": -10,
+       "mute": false,
+       "solo": false
+      }
+     ],
+     "grp": [],
+     "master": {
+      "eq3": [
+       0,
+       0,
+       0
+      ],
+      "send": 0,
+      "ret": 0.8,
+      "lvl": 0
+     }
+    }
+   },
+   {
+    "id": "d8",
+    "def": "nl.patchkamer.masterchain",
+    "version": "1.17.1",
+    "x": 3600,
+    "y": 850,
+    "state": {
+     "profile": "transparent",
+     "target": -14.1,
+     "gain": 1.0,
+     "ceiling": -1.1,
+     "eq": true,
+     "low": 0.16,
+     "mid": -0.4,
+     "high": 0.16,
+     "compress": true,
+     "threshold": -14.2,
+     "ratio": 1.4,
+     "attack": 0.028,
+     "release": 0.25,
+     "knee": 8,
+     "makeup": 1.9,
+     "compMix": 0.9,
+     "limit": true
+    }
+   },
+   {
+    "id": "d9",
+    "def": "nl.patchkamer.speakers",
+    "version": "1.16.0",
+    "x": 3600,
+    "y": 1850,
+    "state": {
+     "lvl": 0.8
+    }
+   }
+  ],
+  "cables": [
+   {
+    "from": {
+     "id": "d1",
+     "port": "track1"
+    },
+    "to": {
+     "id": "d2",
+     "port": "trigger"
+    },
+    "kind": "event"
+   },
+   {
+    "from": {
+     "id": "d1",
+     "port": "track2"
+    },
+    "to": {
+     "id": "d3",
+     "port": "notes"
+    },
+    "kind": "event"
+   },
+   {
+    "from": {
+     "id": "d1",
+     "port": "track3"
+    },
+    "to": {
+     "id": "d4",
+     "port": "notes"
+    },
+    "kind": "event"
+   },
+   {
+    "from": {
+     "id": "d2",
+     "port": "mix"
+    },
+    "to": {
+     "id": "d7",
+     "port": "ch1"
+    },
+    "kind": "audio"
+   },
+   {
+    "from": {
+     "id": "d4",
+     "port": "out"
+    },
+    "to": {
+     "id": "d5",
+     "port": "in"
+    },
+    "kind": "audio"
+   },
+   {
+    "from": {
+     "id": "d5",
+     "port": "out"
+    },
+    "to": {
+     "id": "d7",
+     "port": "ch2"
+    },
+    "kind": "audio"
+   },
+   {
+    "from": {
+     "id": "d3",
+     "port": "out"
+    },
+    "to": {
+     "id": "d7",
+     "port": "ch3"
+    },
+    "kind": "audio"
+   },
+   {
+    "from": {
+     "id": "d7",
+     "port": "s3"
+    },
+    "to": {
+     "id": "d6",
+     "port": "in"
+    },
+    "kind": "audio"
+   },
+   {
+    "from": {
+     "id": "d6",
+     "port": "out"
+    },
+    "to": {
+     "id": "d7",
+     "port": "r3"
+    },
+    "kind": "audio"
+   },
+   {
+    "from": {
+     "id": "d7",
+     "port": "out"
+    },
+    "to": {
+     "id": "d8",
+     "port": "in"
+    },
+    "kind": "audio"
+   },
+   {
+    "from": {
+     "id": "d8",
+     "port": "out"
+    },
+    "to": {
+     "id": "d9",
+     "port": "in"
+    },
+    "kind": "audio"
+   }
+  ]
+ }
+}
