@@ -4,6 +4,11 @@
 
 Alle belangrijke wijzigingen in Patchkamer (de host en de desktop-app) per versie. Het versienummer staat in `patchkamer/version.json` en onder **Instellingen > Versie**. Oudere geschiedenis staat in het git-log.
 
+## 0.50.1 (2026-11-28)
+
+### Opgelost
+- **Acid Stepper 1.14.1: DC-offset tijdens sustain.** De vervormer verzadigt een asymmetrisch gevormde golf die uit het resonante filter komt, wat tijdens een gehouden noot opliep tot circa −19,2 dB DC ten opzichte van de RMS (protocolgrens: −20 dB). Een hoogdoorlaat van 20 Hz (biquad, Q 0,7) na de uitgangsbegrenzer blokkeert de DC zonder het hoorbare bereik te raken; nu circa −57,8 dB. Gemeten met `docs/tools/measure-synth-browser.mjs` (in de browser, offline gerenderd). Poorten, state en presets ongewijzigd. Niet beluisterd.
+
 ## 0.50.0 (2026-11-25)
 
 ### Toegevoegd

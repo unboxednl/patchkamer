@@ -4,6 +4,11 @@
 
 All notable changes to Patchkamer (the host and the desktop app) per version. The version number is in `patchkamer/version.json` and shown under **Settings > Version**. Older history is in the git log.
 
+## 0.50.1 (2026-11-28)
+
+### Fixed
+- **Acid Stepper 1.14.1: DC offset during sustain.** The drive stage saturates an asymmetrically shaped wave coming out of the resonant filter, which built up to about −19.2 dB DC relative to the RMS during a held note (protocol limit: −20 dB). A 20 Hz highpass (biquad, Q 0.7) after the output limiter blocks the DC without touching the audible range; now about −57.8 dB. Measured with `docs/tools/measure-synth-browser.mjs` (browser-based, offline render). Ports, state and presets unchanged. Not listened to.
+
 ## 0.50.0 (2026-11-25)
 
 ### Added
