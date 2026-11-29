@@ -1,5 +1,7 @@
 # MUSIC-THEORY.md: muziektheorie voor Patchkamer
 
+*English version: [MUSIC-THEORY_EN.md](MUSIC-THEORY_EN.md). Dutch is the source text; if the two differ, Dutch is authoritative.*
+
 Dit bestand is voor AI-agents die songs voor Patchkamer componeren. Het is niet geschreven voor mensen. Het hoort bij [AGENTS.md](AGENTS.md) in deze map (het toegangspunt); lees die eerst. Hier staat de theorie die je nodig hebt, vertaald naar de waarden die Patchkamer gebruikt: MIDI-nootnummers, zestiende-stappen, velocity 0 tot 1 en maten. De stijlgidsen in [styles/](styles/README.md) bouwen hierop voort.
 
 Je kunt niet luisteren. Alles hieronder is dus bedoeld om op papier te kloppen: intervallen, nootnummers, tellen. Of iets mooi klinkt, kun je niet toetsen; houd je aan de regels en aan de patronen uit de stijlgidsen.

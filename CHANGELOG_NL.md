@@ -4,6 +4,11 @@
 
 Alle belangrijke wijzigingen in Patchkamer (de host en de desktop-app) per versie. Het versienummer staat in `patchkamer/version.json` en onder **Instellingen > Versie**. Oudere geschiedenis staat in het git-log.
 
+## 0.52.1 (2026-12-07)
+
+### Toegevoegd
+- **Engelse muziektheorie.** `songs/MUSIC-THEORY_EN.md` is de Engelse versie van de theorielaag voor agents die songs componeren (nootnummers, toonladders, akkoorden, progressies, ritme, dynamiek, structuur, arrangeren, mixen, omzetten naar Patchkamer-waarden, controlelijst). Nederlands blijft de brontekst. `songs/AGENTS.md` en de AGENTS.md van de acht sequencers verwijzen nu naar beide talen. De 25 stijlgidsen in `songs/styles/` volgen later.
+
 ## 0.52.0 (2026-11-29)
 
 ### Toegevoegd

@@ -183,14 +183,14 @@ Haal uit de opdracht: **stijl** (of sfeer), **tempo** (of laat de stijlgids kiez
 
 ### Stap 2. Muziekstijl en muziektheorie
 
-Hier begint elke song, vóór je een apparaat aanraakt. Kies uit de [tabel](#6-stijlen-op-hoofdlijnen) de stijl die het dichtst bij de opdracht ligt en lees `styles/<stijl>.md` **helemaal**, daarna [MUSIC-THEORY.md](MUSIC-THEORY.md) voor de delen die je nodig hebt (nootnummers, toonladders, akkoorden, ritme, dynamiek, structuur, mixen, de vertaling naar Patchkamer-waarden in [§12](MUSIC-THEORY.md#12-omzetten-naar-patchkamer) en de [controlelijst](MUSIC-THEORY.md#13-controlelijst)). Mengt de opdracht twee stijlen (bijvoorbeeld "ambient met een beat"), lees dan beide gidsen en kies één stijl voor de ritmesectie en één voor de klankkleur.
+Hier begint elke song, vóór je een apparaat aanraakt. Kies uit de [tabel](#6-stijlen-op-hoofdlijnen) de stijl die het dichtst bij de opdracht ligt en lees `styles/<stijl>.md` **helemaal**, daarna MUSIC-THEORY ([NL](MUSIC-THEORY.md) · [EN](MUSIC-THEORY_EN.md)) voor de delen die je nodig hebt (nootnummers, toonladders, akkoorden, ritme, dynamiek, structuur, mixen, de vertaling naar Patchkamer-waarden in §12 — [NL](MUSIC-THEORY.md#12-omzetten-naar-patchkamer) · [EN](MUSIC-THEORY_EN.md#12-converting-to-patchkamer) — en de controlelijst — [NL](MUSIC-THEORY.md#13-controlelijst) · [EN](MUSIC-THEORY_EN.md#13-checklist)). Mengt de opdracht twee stijlen (bijvoorbeeld "ambient met een beat"), lees dan beide gidsen en kies één stijl voor de ritmesectie en één voor de klankkleur.
 
 Schrijf daarna op papier, voor je verder gaat:
 
 - tempo (`bpm`), swing, maatsoort;
 - **toonsoort en toonladder**, en de **akkoordprogressie** per sectie (met de nootnamen en de MIDI-nummers van de akkoorden);
 - de **structuur**: de secties met hun lengte in maten ([§5](#5-songstructuur-en-lengtes-in-maten)) en wat er per sectie verandert (spanning opbouwen, uitlaten, break, drop);
-- welke **rol** (drums, bas, akkoorden, melodie, pad, textuur) in welke sectie speelt, elk met een eigen register en taak ([MUSIC-THEORY §10](MUSIC-THEORY.md#10-arrangeren)). Houd het klein: 3 tot 6 klankbronnen is genoeg.
+- welke **rol** (drums, bas, akkoorden, melodie, pad, textuur) in welke sectie speelt, elk met een eigen register en taak (MUSIC-THEORY §10: [NL](MUSIC-THEORY.md#10-arrangeren) · [EN](MUSIC-THEORY_EN.md#10-arranging)). Houd het klein: 3 tot 6 klankbronnen is genoeg.
 
 Een maat duurt `240 / bpm` seconden. Dit blad is de basis van het hele nummer en van de review in stap 12.
 
@@ -227,9 +227,9 @@ Zet de apparaten in canvassectie **2 · Instruments**.
 
 Schrijf de noten met de velden van de gekozen sequencer. Per apparaat gelden eigen regels; lees die in zijn `AGENTS.md`. Algemeen:
 
-- **Noot en positie.** Nootnummers zijn MIDI (60 = C4, 36 = C2). Een maat is 16 stappen op een 1/16-raster. Kies posities op papier met de rasterleesregel van [styles/README.md](styles/README.md#leesregel-voor-ritmerasters) en [MUSIC-THEORY §7](MUSIC-THEORY.md#7-ritme).
+- **Noot en positie.** Nootnummers zijn MIDI (60 = C4, 36 = C2). Een maat is 16 stappen op een 1/16-raster. Kies posities op papier met de rasterleesregel van [styles/README.md](styles/README.md#leesregel-voor-ritmerasters) en MUSIC-THEORY §7 ([NL](MUSIC-THEORY.md#7-ritme) · [EN](MUSIC-THEORY_EN.md#7-rhythm)).
 - **Toonlengte.** Kort (staccato) 0,3 tot 0,5 stap, normaal 0,5 tot 0,7, gebonden tot de volgende noot, pads de hele akkoordduur. Hoe dat in de velden heet verschilt: Step Sequencer `ln` en `gate`, Chord Sequencer `len` per stap en `t<n>gate`, Pattern Tracker `len` in rijen, Clip Arranger `len` in zestienden. Zie de sequencer-handleiding ([NL](../docs/sequencers/USER-MANUAL_NL.md#velocity-en-lengte)).
-- **Velocity.** Altijd een eigen waarde per noot, tussen 0,05 en 1: accent 0,9 tot 1, normaal 0,7 tot 0,85, zacht 0,5 tot 0,6, ghost 0,25 tot 0,4. Nooit 0 voor een noot die moet klinken (bij Step Sequencer betekent `vel` 0 "automatisch"; een rust is `n` = -1). Zie [MUSIC-THEORY §8](MUSIC-THEORY.md#8-dynamiek-en-articulatie).
+- **Velocity.** Altijd een eigen waarde per noot, tussen 0,05 en 1: accent 0,9 tot 1, normaal 0,7 tot 0,85, zacht 0,5 tot 0,6, ghost 0,25 tot 0,4. Nooit 0 voor een noot die moet klinken (bij Step Sequencer betekent `vel` 0 "automatisch"; een rust is `n` = -1). Zie MUSIC-THEORY §8 ([NL](MUSIC-THEORY.md#8-dynamiek-en-articulatie) · [EN](MUSIC-THEORY_EN.md#8-dynamics-and-articulation)).
 - **Timing.** Swing zit in de klok (`workspace.swing`); extra feel via `mt` (Step Sequencer), `DEL` (Pattern Tracker) of een kwart stap in `step` (Clip Arranger). Zet swing niet dubbel (host én sequencer). Zie [NL](../docs/sequencers/USER-MANUAL_NL.md#raster-116-132-en-164).
 - **Raster.** De opslageenheid van een patroon hangt af van `res` (Step Sequencer), `rowsPerBeat` (Pattern Tracker), `grid`/`division` (Chord Sequencer) of zestienden (Clip Arranger). Verander je het raster, schrijf de stappen dan opnieuw.
 - **Volledige lijsten.** Step Sequencer wil in `n`, `vel`, `ln`, `acc` en `mt` altijd 64 plaatsen. Een lijst die korter is, laat het beginpatroon van het apparaat staan.
@@ -258,7 +258,7 @@ Leg één kabel per verbinding vast in `cables`. Controleer elke poort-`id` in d
 
 ### Stap 9. Afmixen en mastering
 
-- Niveaus op hoofdlijnen: [MUSIC-THEORY §11](MUSIC-THEORY.md#11-mixen-op-hoofdlijnen). Begin met kick en bas, voeg de rest zachter toe.
+- Niveaus op hoofdlijnen: MUSIC-THEORY §11 ([NL](MUSIC-THEORY.md#11-mixen-op-hoofdlijnen) · [EN](MUSIC-THEORY_EN.md#11-mixing-basics)). Begin met kick en bas, voeg de rest zachter toe.
 - De Mixer rekent in dB (`lvl` −60 tot 6, standaard −6; master 0). Zet kanalen tussen −8 en −16 dB als je meerdere bronnen optelt; zet ze zachter als `check-song.py` een te hoge piek meldt.
 - Master Chain: kies een preset uit de map `Styles` die bij je stijl past (de namen zijn genres) en zet het plafond (`ceiling`) op −3 dBTP of lager. Speakers heeft een begrenzer (drempel −3 dB) achter het volume (`lvl` standaard 0,8), maar laat je mix niet op die begrenzer rekenen.
 - Meer over mastering: [NL](../docs/mastering/USER-MANUAL_NL.md) · [EN](../docs/mastering/USER-MANUAL_EN.md).
@@ -284,7 +284,7 @@ Eis voor een oplevering:
 - Piek tussen −24 en −1 dBFS over de hele meting (een piek lager dan −24 is te zacht om te beoordelen, hoger dan −1 laat geen ruimte). Stel `--seconds` zo in dat de **laatste sectie** erin valt (de duur van de song is `maten × 240 / bpm` seconden); anders meet je niet wat later komt, en een rol die pas na N seconden begint, valt buiten de meting.
 - De eerste seconden van de meting zijn vaak stil: de audio start dan nog. Het script waarschuwt alleen voor stilte **na** het eerste geluid.
 - Check elk kanaal apart: maak een kopie van de song met `"solo": true` bij één Mixer-kanaal en draai het script met genoeg seconden. Zo zie je een stille bron, die in de som niet opvalt.
-- Daarnaast: lees [MUSIC-THEORY §13](MUSIC-THEORY.md#13-controlelijst) langs en de **Aanvullende werkafspraken** onderaan de stijlgids.
+- Daarnaast: lees MUSIC-THEORY §13 ([NL](MUSIC-THEORY.md#13-controlelijst) · [EN](MUSIC-THEORY_EN.md#13-checklist)) langs en de **Aanvullende werkafspraken** onderaan de stijlgids.
 
 Het script zegt niets over of het goed klinkt.
 
@@ -292,9 +292,9 @@ Het script zegt niets over of het goed klinkt.
 
 Een song gaat pas naar de gebruiker nadat hij is **gereviewd op harmonie, opbouw en muziektheorie**. Doe dit als een aparte ronde, bij voorkeur door een andere agent die alleen het bestand en je blad van stap 2 krijgt (die kijkt zonder jouw aannames), en zo niet, dan zelf met een pauze tussen schrijven en lezen. Lees de noten uit het bestand, niet uit je geheugen. Controleer:
 
-- **Harmonie.** Elke noot ligt in de toonladder of is een bewuste afwijking (chromatische doorgang, blue note, leadingtone). Akkoorden kloppen met de progressie van stap 2 (MIDI-nummers, inversies, stemvoering zonder grote sprongen). Bas en akkoorden botsen niet (de bas speelt de grondtoon of een akkoordtoon op de maat). Geen twee bronnen die dezelfde functie in hetzelfde register spelen. Hoogste en laagste noot per rol liggen binnen het register van de rol ([MUSIC-THEORY §10](MUSIC-THEORY.md#10-arrangeren)).
+- **Harmonie.** Elke noot ligt in de toonladder of is een bewuste afwijking (chromatische doorgang, blue note, leadingtone). Akkoorden kloppen met de progressie van stap 2 (MIDI-nummers, inversies, stemvoering zonder grote sprongen). Bas en akkoorden botsen niet (de bas speelt de grondtoon of een akkoordtoon op de maat). Geen twee bronnen die dezelfde functie in hetzelfde register spelen. Hoogste en laagste noot per rol liggen binnen het register van de rol (MUSIC-THEORY §10: [NL](MUSIC-THEORY.md#10-arrangeren) · [EN](MUSIC-THEORY_EN.md#10-arranging)).
 - **Opbouw.** Het aantal maten per sectie klopt met stap 2 en met het arrangement. Er verandert iets elke 8 maten (nieuwe rol, filter, fill). Er is een verloop: een intro die opbouwt, spanning en ontlading, een break of drop op een plek die het hoort, een einde dat rustig uitloopt of netjes sluit ([§5](#5-songstructuur-en-lengtes-in-maten)). Geen sectie die alleen een kopie is zonder verandering. Elke sectie heeft een doel dat je in één zin kunt zeggen.
-- **Muziektheorie en ritme.** Ritme en accenten volgen de stijl (kick, backbeat, swing niet dubbel), velocity en articulatie variëren, de dynamiek loopt mee met de structuur ([MUSIC-THEORY §7, §8 en §13](MUSIC-THEORY.md#13-controlelijst)). Modulatie en effecten ondersteunen de muziek en niet andersom.
+- **Muziektheorie en ritme.** Ritme en accenten volgen de stijl (kick, backbeat, swing niet dubbel), velocity en articulatie variëren, de dynamiek loopt mee met de structuur (MUSIC-THEORY §7, §8 en §13: [NL](MUSIC-THEORY.md#13-controlelijst) · [EN](MUSIC-THEORY_EN.md#13-checklist)). Modulatie en effecten ondersteunen de muziek en niet andersom.
 - **Techniek.** De controles van stap 11 zijn groen en elke rol is bij solo hoorbaar.
 
 Vind je een fout, herstel hem in het bestand en herhaal stap 11 en 12. Een review die niets vindt, schrijf je ook op ("geen bevindingen" met wat je controleerde). Je kunt niet luisteren: schrijf in de oplevering dat harmonie, opbouw en theorie op papier zijn gecontroleerd en niet gehoord.
@@ -305,7 +305,7 @@ Lever op: het pad van het bestand, de stijl en de structuur (secties met maten e
 
 ## 5. Songstructuur en lengtes in maten
 
-Een maat duurt `240 / bpm` seconden (4/4); 8 maten bij 124 BPM zijn 15,5 s. Typische secties zijn 4, 8 of 16 maten en iets verandert elke 8 maten ([MUSIC-THEORY §9](MUSIC-THEORY.md#9-songstructuur-en-maatlengtes)). Hoe je structuur uitdrukt hangt af van de sequencer. Kies **één** manier voor je song:
+Een maat duurt `240 / bpm` seconden (4/4); 8 maten bij 124 BPM zijn 15,5 s. Typische secties zijn 4, 8 of 16 maten en iets verandert elke 8 maten (MUSIC-THEORY §9: [NL](MUSIC-THEORY.md#9-songstructuur-en-maatlengtes) · [EN](MUSIC-THEORY_EN.md#9-song-structure-and-bar-lengths)). Hoe je structuur uitdrukt hangt af van de sequencer. Kies **één** manier voor je song:
 
 | Manier | Wanneer | Hoe |
 |---|---|---|
@@ -318,7 +318,7 @@ Let op bij structuur:
 
 - **Eén lus is geen song.** Een lus van 4 maten die eindeloos herhaalt is een goed voorbeeld voor het formaat, maar voor een echte song kies je een van de eerste drie manieren. Een drumcomputer met een eigen patroon speelt altijd door: de drums staan dan in elke sectie. Laat je ze in een sectie weg, gebruik dan een sequencer die drumtrigs stuurt (Pattern Tracker of Clip Arranger met een `drums`-spoor naar de `trigger`-ingang van Drum Kit of Pulse Drums).
 - **Chord Sequencer**: de vier scènes wisselt de gebruiker (of `scene` in de state); er is geen automatische volgorde. Voor structuur dus een van de sequencers uit de tabel.
-- **Lengte.** Een song van 2 tot 4 minuten is bij 120 BPM 60 tot 120 maten. Voorbeelden van opbouw in maten: [MUSIC-THEORY §9](MUSIC-THEORY.md#9-songstructuur-en-maatlengtes) en de tabel "Arrangement en songstructuur" in elke stijlgids.
+- **Lengte.** Een song van 2 tot 4 minuten is bij 120 BPM 60 tot 120 maten. Voorbeelden van opbouw in maten: MUSIC-THEORY §9 ([NL](MUSIC-THEORY.md#9-songstructuur-en-maatlengtes) · [EN](MUSIC-THEORY_EN.md#9-song-structure-and-bar-lengths)) en de tabel "Arrangement en songstructuur" in elke stijlgids.
 - **Overgangen.** Een fill in de laatste maat, een riser 1 tot 2 maten voor een drop, of een tel stilte. Haal in een break lagen weg in plaats van er iets bij te zetten.
 - **Een song loopt.** De meeste sequencers beginnen na het einde opnieuw (`loop`, `songLoop`). Laat de laatste sectie dus een rustig einde hebben, of laat de song bewust terugvloeien naar het begin.
 
@@ -401,7 +401,7 @@ Nuances die over stijlen heen gelden:
 | Swing dubbel | te losse timing | alleen `workspace.swing`, `swing` van de sequencer op 0 |
 | Dezelfde `id` voor twee apparaten | de tweede verdringt de eerste | `d1`, `d2`, …, uniek |
 | Mono-synth met overlappende noten | noten knippen elkaar af | laat de lengte eindigen voor de volgende noot, of gebruik een polyfone synth |
-| Geen verandering over 16 maten of meer | de song raakt het spoor bijster | verander elke 8 maten iets ([MUSIC-THEORY §10](MUSIC-THEORY.md#10-arrangeren)) |
+| Geen verandering over 16 maten of meer | de song raakt het spoor bijster | verander elke 8 maten iets (MUSIC-THEORY §10: [NL](MUSIC-THEORY.md#10-arrangeren) · [EN](MUSIC-THEORY_EN.md#10-arranging)) |
 | Clipinhoud uit een sequencerpreset overgenomen | de song klinkt als de preset en niet als jouw akkoorden en structuur | kopieer van de preset alleen sporen, scènes en arrangement; schrijf `notes`, `cc` en `auto` van de clips zelf (stap 5) |
 | Apparaat in geen of twee canvassecties, of een `n` dubbel | de sectie klopt niet met de volgorde van de werkwijze | `members` samen = alle `devices`, geen dubbele `id`, elke `n` één keer |
 | Review overgeslagen | akkoorden die niet in de toonladder passen, een sectie zonder verloop | stap 12: harmonie, opbouw en theorie langs, bevindingen opschrijven |
@@ -434,7 +434,7 @@ Let op:           je kunt niet luisteren; zeg niet dat het goed klinkt. Commit o
 Dit bestand is het toegangspunt. De rest:
 
 **Songs**
-- [MUSIC-THEORY.md](MUSIC-THEORY.md): muziektheorie vertaald naar Patchkamer-waarden (nootnummers, toonladders, akkoorden, ritme, dynamiek, structuur, mixen, omzetten, controlelijst)
+- MUSIC-THEORY: [NL](MUSIC-THEORY.md) · [EN](MUSIC-THEORY_EN.md) — muziektheorie vertaald naar Patchkamer-waarden (nootnummers, toonladders, akkoorden, ritme, dynamiek, structuur, mixen, omzetten, controlelijst)
 - [styles/README.md](styles/README.md): overzicht en leesregel; de 25 stijlgidsen staan in de [tabel hierboven](#6-stijlen-op-hoofdlijnen)
 - Voorbeelden: [example-house](example-house.patchkamer-song.json), [example-ambient](example-ambient.patchkamer-song.json), [example-hip-hop](example-hip-hop.patchkamer-song.json)
 - [README.md](README.md) · [README_NL.md](README_NL.md): wat in `songs/` staat en de licentie; [LICENSE](LICENSE)
