@@ -4,6 +4,11 @@
 
 Alle belangrijke wijzigingen in Patchkamer (de host en de desktop-app) per versie. Het versienummer staat in `patchkamer/version.json` en onder **Instellingen > Versie**. Oudere geschiedenis staat in het git-log.
 
+## 0.52.0 (2026-11-29)
+
+### Toegevoegd
+- **Drie starter-songs erbij: Hollow Vigil (dark ambient), Autumn Etude (neo-classical) en Neon Skyline (synthwave).** Nieuwe mappen `songs/dark-ambient/`, `songs/neo-classical/` en `songs/synthwave/`, vervolg op de starter-songs van 0.51.0. Op papier en met metingen gecontroleerd (`check-song.py`, volle songlengte, geen clipping, geen NaN), niet beluisterd. `songs/README.md`/`README_NL.md` uitgebreid met de drie nieuwe songs.
+
 ## 0.51.0 (2026-11-28)
 
 ### Toegevoegd

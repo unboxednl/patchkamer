@@ -84,13 +84,16 @@ Zes songs met een Clip Arranger voor de structuur, Pulse Drums of Drum Kit met e
 
 ## Starter-songs
 
-Een snelle route van een lege werkruimte naar iets dat speelt: open er een, druk op **Start**, en vervang daarna de apparaten één voor één door je eigen keuzes. Elke songmap onder `songs/` groeit toe naar één van de 25 stijlgidsen in [styles/](styles/); dit zijn de eerste drie. Op papier en met metingen gecontroleerd (niveaus, geen clipping, elk kanaal geeft geluid), **niet beluisterd**.
+Een snelle route van een lege werkruimte naar iets dat speelt: open er een, druk op **Start**, en vervang daarna de apparaten één voor één door je eigen keuzes. Elke songmap onder `songs/` groeit toe naar één van de 25 stijlgidsen in [styles/](styles/); dit zijn de eerste zes. Op papier en met metingen gecontroleerd (niveaus, geen clipping, elk kanaal geeft geluid), **niet beluisterd**.
 
 | Bestand | Stijl | Opbouw |
 |---|---|---|
 | [quiet-horizon](ambient/quiet-horizon.patchkamer-song.json) | ambient, 64 BPM, C lydisch | tweedelige intro, tweedelig hoofdgedeelte, tweedelige outro (48 maten, 3:00) |
 | [low-light](deep-house/low-light.patchkamer-song.json) | deep house, 120 BPM, A mineur | intro, driedelige hoofdlus (twee keer), break, outro (72 maten, 2:24) |
 | [quiet-harbor](ballad/quiet-harbor.patchkamer-song.json) | ballad, 66 BPM, C majeur | intro, couplet, refrein, couplet, brug, refrein, outro (48 maten, 2:55) |
+| [hollow-vigil](dark-ambient/hollow-vigil.patchkamer-song.json) | dark ambient, 56 BPM, E frygisch | entree, dissonante piek, uitdunnende afbouw (40 maten, 2:51) |
+| [autumn-etude](neo-classical/autumn-etude.patchkamer-song.json) | neo-classical, 72 BPM, A mineur | intro, thema, thema-herhaling, ontwikkeling, climax, terugkeer, outro (48 maten, 2:40) |
+| [neon-skyline](synthwave/neon-skyline.patchkamer-song.json) | synthwave, 104 BPM, A mineur | intro, couplet, refrein, couplet, refrein, outro (72 maten, 2:46) |
 
 Zelf een song componeren als AI-agent? Begin bij [AGENTS.md](AGENTS.md).
 

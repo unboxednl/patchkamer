@@ -84,13 +84,16 @@ Six songs with a Clip Arranger for the structure, Pulse Drums or Drum Kit with a
 
 ## Starter songs
 
-A quick route from an empty workspace to something that plays: open one of these, press **Start**, then swap out the devices one at a time for your own. Each style folder under `songs/` is building towards one of the 25 style guides in [styles/](styles/); these three are the first. Checked on paper and by measurement (levels, no clipping, every channel makes sound), **not listened to**.
+A quick route from an empty workspace to something that plays: open one of these, press **Start**, then swap out the devices one at a time for your own. Each style folder under `songs/` is building towards one of the 25 style guides in [styles/](styles/); these six are so far. Checked on paper and by measurement (levels, no clipping, every channel makes sound), **not listened to**.
 
 | File | Style | Structure |
 |---|---|---|
 | [quiet-horizon](ambient/quiet-horizon.patchkamer-song.json) | ambient, 64 BPM, C lydian | two-part intro, two-part main, two-part outro (48 bars, 3:00) |
 | [low-light](deep-house/low-light.patchkamer-song.json) | deep house, 120 BPM, A minor | intro, three-part main loop (twice), break, outro (72 bars, 2:24) |
 | [quiet-harbor](ballad/quiet-harbor.patchkamer-song.json) | ballad, 66 BPM, C major | intro, verse, chorus, verse, bridge, chorus, outro (48 bars, 2:55) |
+| [hollow-vigil](dark-ambient/hollow-vigil.patchkamer-song.json) | dark ambient, 56 BPM, E phrygian | entrance, dissonant peak, thinning descent (40 bars, 2:51) |
+| [autumn-etude](neo-classical/autumn-etude.patchkamer-song.json) | neo-classical, 72 BPM, A minor | intro, theme, theme reprise, development, climax, return, outro (48 bars, 2:40) |
+| [neon-skyline](synthwave/neon-skyline.patchkamer-song.json) | synthwave, 104 BPM, A minor | intro, verse, chorus, verse, chorus, outro (72 bars, 2:46) |
 
 To compose your own song as an AI agent, start at [AGENTS.md](AGENTS.md) (in Dutch).
 
