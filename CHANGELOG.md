@@ -4,6 +4,11 @@
 
 All notable changes to Patchkamer (the host and the desktop app) per version. The version number is in `patchkamer/version.json` and shown under **Settings > Version**. Older history is in the git log.
 
+## 0.52.2 (2026-12-07)
+
+### Added
+- **English style guides, group A.** Nine of the 25 style guides in `songs/styles/` now have an English sibling: `techno_EN.md`, `house_EN.md`, `deep-house_EN.md`, `trance_EN.md`, `drum-and-bass_EN.md`, `dubstep_EN.md`, `breakbeat_EN.md`, `electro_EN.md`, `synthwave_EN.md`. Dutch stays the source text; each pair links to the other. The remaining 16 style guides and `songs/styles/README.md` follow in later batches.
+
 ## 0.52.1 (2026-12-07)
 
 ### Added

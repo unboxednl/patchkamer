@@ -4,6 +4,11 @@
 
 Alle belangrijke wijzigingen in Patchkamer (de host en de desktop-app) per versie. Het versienummer staat in `patchkamer/version.json` en onder **Instellingen > Versie**. Oudere geschiedenis staat in het git-log.
 
+## 0.52.2 (2026-12-07)
+
+### Toegevoegd
+- **Engelse stijlgidsen, groep A.** Negen van de 25 stijlgidsen in `songs/styles/` hebben nu een Engelse tegenhanger: `techno_EN.md`, `house_EN.md`, `deep-house_EN.md`, `trance_EN.md`, `drum-and-bass_EN.md`, `dubstep_EN.md`, `breakbeat_EN.md`, `electro_EN.md`, `synthwave_EN.md`. Nederlands blijft de brontekst; elk paar verwijst naar de andere taal. De overige 16 stijlgidsen en `songs/styles/README.md` volgen in latere batches.
+
 ## 0.52.1 (2026-12-07)
 
 ### Toegevoegd
