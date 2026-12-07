@@ -4,6 +4,11 @@
 
 Alle belangrijke wijzigingen in Patchkamer (de host en de desktop-app) per versie. Het versienummer staat in `patchkamer/version.json` en onder **Instellingen > Versie**. Oudere geschiedenis staat in het git-log.
 
+## 0.52.3 (2026-12-07)
+
+### Toegevoegd
+- **Engelse stijlgidsen, groep B.** Acht meer van de 25 stijlgidsen in `songs/styles/` hebben nu een Engelse tegenhanger: `afrobeat-latin_EN.md`, `ambient_EN.md`, `ballad_EN.md`, `chiptune_EN.md`, `cinematic_EN.md`, `dark-ambient_EN.md`, `funk-disco_EN.md`, `garage-2step_EN.md`. Zelfde conventie als groep A: Nederlands blijft de brontekst, elk paar verwijst naar de andere taal. 17 van de 25 stijlgidsen hebben nu een Engelse versie; de overige 8 en `songs/styles/README.md` volgen in een latere batch.
+
 ## 0.52.2 (2026-12-07)
 
 ### Toegevoegd

@@ -4,6 +4,11 @@
 
 All notable changes to Patchkamer (the host and the desktop app) per version. The version number is in `patchkamer/version.json` and shown under **Settings > Version**. Older history is in the git log.
 
+## 0.52.3 (2026-12-07)
+
+### Added
+- **English style guides, group B.** Eight more of the 25 style guides in `songs/styles/` now have an English sibling: `afrobeat-latin_EN.md`, `ambient_EN.md`, `ballad_EN.md`, `chiptune_EN.md`, `cinematic_EN.md`, `dark-ambient_EN.md`, `funk-disco_EN.md`, `garage-2step_EN.md`. Same convention as group A: Dutch stays the source text, each pair links to the other. 17 of 25 style guides now have an English version; the remaining 8 and `songs/styles/README.md` follow in a later batch.
+
 ## 0.52.2 (2026-12-07)
 
 ### Added
