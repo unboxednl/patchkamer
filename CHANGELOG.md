@@ -4,6 +4,11 @@
 
 All notable changes to Patchkamer (the host and the desktop app) per version. The version number is in `patchkamer/version.json` and shown under **Settings > Version**. Older history is in the git log.
 
+## 0.52.4 (2026-12-07)
+
+### Added
+- **English style guides, group C — the theory layer is now fully bilingual.** The last 8 of the 25 style guides in `songs/styles/` now have an English sibling: `hip-hop_EN.md`, `industrial_EN.md`, `jazz-blues_EN.md`, `lo-fi_EN.md`, `neo-classical_EN.md`, `pop_EN.md`, `reggae-dub_EN.md`, `trap_EN.md`. `songs/styles/README.md` also gets an English sibling, `README_EN.md`, with the same style table pointing at the English guides. All 25 style guides and the overview now exist in both languages; Dutch stays the source text and leads on difference, each pair links to the other. `songs/AGENTS.md` and `songs/MUSIC-THEORY.md`/`MUSIC-THEORY_EN.md` now link to both languages of `styles/README` wherever they referenced it.
+
 ## 0.52.3 (2026-12-07)
 
 ### Added

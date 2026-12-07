@@ -1,5 +1,7 @@
 # Stijlgids: reggae en dub
 
+*English version: [reggae-dub_EN.md](reggae-dub_EN.md). Dutch is the source text; if the two differ, Dutch is authoritative.*
+
 Dit bestand is voor AI-agents die een song in deze stijl componeren. Het hoort bij [../AGENTS.md](../AGENTS.md) en [../MUSIC-THEORY.md](../MUSIC-THEORY.md); lees die eerst. Rasterleesregel: `X` sterk (0,95 tot 1), `x` normaal (0,7 tot 0,85), `o` zwak (0,45 tot 0,6), `g` ghost (0,25 tot 0,4), `.` rust; 16 tekens zijn één maat in 1/16. Je kunt niet luisteren; alles hieronder is op papier gecontroleerd.
 
 ## Kenmerken

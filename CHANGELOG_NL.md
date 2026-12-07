@@ -4,6 +4,11 @@
 
 Alle belangrijke wijzigingen in Patchkamer (de host en de desktop-app) per versie. Het versienummer staat in `patchkamer/version.json` en onder **Instellingen > Versie**. Oudere geschiedenis staat in het git-log.
 
+## 0.52.4 (2026-12-07)
+
+### Toegevoegd
+- **Engelse stijlgidsen, groep C — de theorielaag is nu volledig tweetalig.** De laatste 8 van de 25 stijlgidsen in `songs/styles/` hebben nu een Engelse tegenhanger: `hip-hop_EN.md`, `industrial_EN.md`, `jazz-blues_EN.md`, `lo-fi_EN.md`, `neo-classical_EN.md`, `pop_EN.md`, `reggae-dub_EN.md`, `trap_EN.md`. Ook `songs/styles/README.md` krijgt een Engelse tegenhanger, `README_EN.md`, met dezelfde stijltabel die naar de Engelse gidsen wijst. Alle 25 stijlgidsen en het overzicht bestaan nu in beide talen; Nederlands blijft de brontekst en leidend bij verschil, elk paar verwijst naar de andere taal. `songs/AGENTS.md` en `songs/MUSIC-THEORY.md`/`MUSIC-THEORY_EN.md` wijzen nu naar beide talen van `styles/README` waar ze er eerder naar verwezen.
+
 ## 0.52.3 (2026-12-07)
 
 ### Toegevoegd

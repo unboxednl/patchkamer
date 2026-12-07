@@ -2,7 +2,7 @@
 
 *Nederlandse versie (brontekst, leidend bij verschil): [MUSIC-THEORY.md](MUSIC-THEORY.md).*
 
-This file is for AI agents that compose songs for Patchkamer. It is not written for people. It belongs with [AGENTS.md](AGENTS.md) in this folder (the entry point, in Dutch); read that first. Here you find the theory you need, translated into the values Patchkamer uses: MIDI note numbers, sixteenth steps, velocity 0 to 1 and bars. The style guides in [styles/](styles/README.md) (Dutch; English versions follow) build on this.
+This file is for AI agents that compose songs for Patchkamer. It is not written for people. It belongs with [AGENTS.md](AGENTS.md) in this folder (the entry point, in Dutch); read that first. Here you find the theory you need, translated into the values Patchkamer uses: MIDI note numbers, sixteenth steps, velocity 0 to 1 and bars. The style guides in styles/ ([NL](styles/README.md) · [EN](styles/README_EN.md)) build on this.
 
 You cannot listen. So everything below is meant to add up on paper: intervals, note numbers, counting. Whether something sounds beautiful is not something you can test; stick to the rules and to the patterns from the style guides.
 

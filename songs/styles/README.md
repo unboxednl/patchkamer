@@ -1,5 +1,7 @@
 # Stijlgidsen
 
+*English version: [README_EN.md](README_EN.md). Dutch is the source text; if the two differ, Dutch is authoritative.*
+
 Dit bestand is voor AI-agents die songs voor Patchkamer componeren. Het hoort bij [../AGENTS.md](../AGENTS.md) (toegangspunt) en [../MUSIC-THEORY.md](../MUSIC-THEORY.md) (theorie en vertaling naar Patchkamer-waarden). Elke gids heeft dezelfde kopjes, zodat je stijlen kunt vergelijken: Kenmerken; Tempo en maatsoort; Toonsoort en harmonie; Ritme; Bas; Akkoorden en pads; Melodie en lead; Arrangement en songstructuur; Dynamiek en nuances; Passende devices, tunes en presets; Minimale startconfiguratie.
 
 Je kunt niet luisteren. De gidsen bevatten patronen, nootnummers en tellen die op papier te controleren zijn; ze zeggen niets over hoe iets klinkt. Tempo-bereiken zijn richtlijnen; de host accepteert 40 tot 200 BPM.

@@ -227,7 +227,7 @@ Zet de apparaten in canvassectie **2 · Instruments**.
 
 Schrijf de noten met de velden van de gekozen sequencer. Per apparaat gelden eigen regels; lees die in zijn `AGENTS.md`. Algemeen:
 
-- **Noot en positie.** Nootnummers zijn MIDI (60 = C4, 36 = C2). Een maat is 16 stappen op een 1/16-raster. Kies posities op papier met de rasterleesregel van [styles/README.md](styles/README.md#leesregel-voor-ritmerasters) en MUSIC-THEORY §7 ([NL](MUSIC-THEORY.md#7-ritme) · [EN](MUSIC-THEORY_EN.md#7-rhythm)).
+- **Noot en positie.** Nootnummers zijn MIDI (60 = C4, 36 = C2). Een maat is 16 stappen op een 1/16-raster. Kies posities op papier met de rasterleesregel ([NL](styles/README.md#leesregel-voor-ritmerasters) · [EN](styles/README_EN.md#reading-rule-for-rhythm-grids)) en MUSIC-THEORY §7 ([NL](MUSIC-THEORY.md#7-ritme) · [EN](MUSIC-THEORY_EN.md#7-rhythm)).
 - **Toonlengte.** Kort (staccato) 0,3 tot 0,5 stap, normaal 0,5 tot 0,7, gebonden tot de volgende noot, pads de hele akkoordduur. Hoe dat in de velden heet verschilt: Step Sequencer `ln` en `gate`, Chord Sequencer `len` per stap en `t<n>gate`, Pattern Tracker `len` in rijen, Clip Arranger `len` in zestienden. Zie de sequencer-handleiding ([NL](../docs/sequencers/USER-MANUAL_NL.md#velocity-en-lengte)).
 - **Velocity.** Altijd een eigen waarde per noot, tussen 0,05 en 1: accent 0,9 tot 1, normaal 0,7 tot 0,85, zacht 0,5 tot 0,6, ghost 0,25 tot 0,4. Nooit 0 voor een noot die moet klinken (bij Step Sequencer betekent `vel` 0 "automatisch"; een rust is `n` = -1). Zie MUSIC-THEORY §8 ([NL](MUSIC-THEORY.md#8-dynamiek-en-articulatie) · [EN](MUSIC-THEORY_EN.md#8-dynamics-and-articulation)).
 - **Timing.** Swing zit in de klok (`workspace.swing`); extra feel via `mt` (Step Sequencer), `DEL` (Pattern Tracker) of een kwart stap in `step` (Clip Arranger). Zet swing niet dubbel (host én sequencer). Zie [NL](../docs/sequencers/USER-MANUAL_NL.md#raster-116-132-en-164).
@@ -324,7 +324,7 @@ Let op bij structuur:
 
 ## 6. Stijlen op hoofdlijnen
 
-Overzicht en leesregel voor de rasters: [styles/README.md](styles/README.md). Tempo's zijn richtlijnen; de host accepteert 40 tot 200 BPM. Elke gids heeft dezelfde kopjes: Kenmerken; Tempo en maatsoort; Toonsoort en harmonie; Ritme; Bas; Akkoorden en pads; Melodie en lead; Arrangement en songstructuur; Dynamiek en nuances; Passende devices, tunes en presets; Minimale startconfiguratie.
+Overzicht en leesregel voor de rasters: [NL](styles/README.md) · [EN](styles/README_EN.md). Tempo's zijn richtlijnen; de host accepteert 40 tot 200 BPM. Elke gids heeft dezelfde kopjes: Kenmerken; Tempo en maatsoort; Toonsoort en harmonie; Ritme; Bas; Akkoorden en pads; Melodie en lead; Arrangement en songstructuur; Dynamiek en nuances; Passende devices, tunes en presets; Minimale startconfiguratie.
 
 | Stijl | BPM | Waar het om draait | Gids |
 |---|---|---|---|
@@ -435,7 +435,7 @@ Dit bestand is het toegangspunt. De rest:
 
 **Songs**
 - MUSIC-THEORY: [NL](MUSIC-THEORY.md) · [EN](MUSIC-THEORY_EN.md) — muziektheorie vertaald naar Patchkamer-waarden (nootnummers, toonladders, akkoorden, ritme, dynamiek, structuur, mixen, omzetten, controlelijst)
-- [styles/README.md](styles/README.md): overzicht en leesregel; de 25 stijlgidsen staan in de [tabel hierboven](#6-stijlen-op-hoofdlijnen)
+- styles/README: [NL](styles/README.md) · [EN](styles/README_EN.md) — overzicht en leesregel; de 25 stijlgidsen staan in de [tabel hierboven](#6-stijlen-op-hoofdlijnen)
 - Voorbeelden: [example-house](example-house.patchkamer-song.json), [example-ambient](example-ambient.patchkamer-song.json), [example-hip-hop](example-hip-hop.patchkamer-song.json)
 - [README.md](README.md) · [README_NL.md](README_NL.md): wat in `songs/` staat en de licentie; [LICENSE](LICENSE)
 
