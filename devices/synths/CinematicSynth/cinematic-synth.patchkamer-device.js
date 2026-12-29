@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
+// 1.17.2 — Tikken en CPU bij snelle sequencers met lange uitklink (bv. Night Texture onder een stap-sequencer): een afgekapte stem die al uitklonk sprong naar zijn houdniveau voordat hij wegfadede (hoorbare tik); nu start de afkapping vanaf de echte gain. Een uitklinkende stem stopt bovendien zodra hij onder -80 dB is (niet pas na 1,6 x de uitklinktijd), waardoor er veel minder stemmen tegelijk klinken. Klank en instellingen ongewijzigd.
 // 1.17.1 — Prestatie bij snel spelen: afgeklonken noten (nog in hun uitklink) telden niet mee voor de stemlimiet, waardoor onder een stresstest meer dan 150 stemmen tegelijk klonken en de audioklok achterliep. Nu staat er een tweede grens van 32 klinkende stemmen (uitklinkende stemmen eerst, anders de oudste, met een korte afsluiting van 30 ms). Bij normaal spelen en bij minder dan 32 stemmen is de klank ongewijzigd.
 // 1.17.0 — Uitleg naar about (menu Over Cinematic Synth); de UI toont geen uitlegtekst meer.
 // 1.16.0 — Titel in de UI verwijderd: de kaartbalk toont de naam; de ondertitel staat nu in about.
@@ -66,7 +67,7 @@ const TXT = {
 };
 
 export default {
-  id: 'nl.patchkamer.cinematicsynth', name: 'Cinematic Synth', version: '1.17.1', modExclude: ['unison', 'layerOct', 'octaves', 'transpose'], kind: 'instrument', category: 'synth', ui: { width: 760, minWidth: 340 },
+  id: 'nl.patchkamer.cinematicsynth', name: 'Cinematic Synth', version: '1.17.2', modExclude: ['unison', 'layerOct', 'octaves', 'transpose'], kind: 'instrument', category: 'synth', ui: { width: 760, minWidth: 340 },
   about: { nl: 'Een filmische synth voor braams, pads, drones, ostinati en arpeggio\'s.\n\nVerbind Noten met een keyboard of sequencer. De pulsmotor volgt de klok: druk op Start.', en: 'A cinematic synth for braams, pads, drones, ostinatos and arpeggios.\n\nConnect Notes to a keyboard or sequencer. The pulse engine follows the clock: press Start.' },
   i18n: { nl: { ports: { notes: 'Noten', out: 'Uit' } } },
   ports: { audioIn: [], audioOut: [{ id: 'out', name: 'Out' }], eventIn: [{ id: 'notes', name: 'Notes' }], eventOut: [], modIn: [], modOut: [], multiIn: [], multiOut: [] },
@@ -109,7 +110,7 @@ export default {
     }
     // ---- stemmen ----
     const hzOf = n => 440 * Math.pow(2, (n - 69) / 12);
-    const envAt = (v, t) => { const e = v.env, x = t - v.t0; if (x <= 0) return 0; if (x < e.a) return e.peak * (x / e.a); return e.sus + (e.peak - e.sus) * Math.exp(-(x - e.a) / (e.d / 3)); };
+    const envAt = (v, t) => { if (v.relT !== undefined && t >= v.relT) return v.relG * Math.exp(-(t - v.relT) / (Math.max(0.05, v.rel) / 4)); const e = v.env, x = t - v.t0; if (x <= 0) return 0; if (x < e.a) return e.peak * (x / e.a); return e.sus + (e.peak - e.sus) * Math.exp(-(x - e.a) / (e.d / 3)); };
     function killVoice(v, t) { if (v.dead) return; v.dead = true; try { v.g.gain.cancelScheduledValues(t); v.g.gain.setValueAtTime(envAt(v, t), t); v.g.gain.linearRampToValueAtTime(0, t + 0.03); } catch (e) { /* al gestopt */ } for (const o of v.src) { try { o.stop(t + 0.05); } catch (e) { /* al gestopt */ } } }
     function noteOn(note, vel, t, dur, hold) {
       if (!Number.isFinite(note) || !Number.isFinite(t)) return null; note = clamp(Math.round(note), 0, 127); vel = Number.isFinite(vel) ? clamp(vel, 0.01, 1) : 0.8;
@@ -136,9 +137,11 @@ export default {
       return v;
     }
     function release(v, t) {
-      if (!v || v.off || v.dead) return; v.off = true; t = Math.max(t, v.t0 + 0.003) + 0.0005; const r = Math.max(0.05, v.rel);
-      try { v.g.gain.cancelScheduledValues(t); v.g.gain.setValueAtTime(envAt(v, t), t); v.g.gain.setTargetAtTime(0, t, r / 4); } catch (e) { /* ok */ }
-      for (const o of v.src) { try { o.stop(t + r * 1.6 + 0.2); } catch (e) { /* ok */ } }
+      if (!v || v.off || v.dead) return; v.off = true; t = Math.max(t, v.t0 + 0.003) + 0.0005; const r = Math.max(0.05, v.rel), g0 = envAt(v, t);
+      v.relT = t; v.relG = g0; // killVoice en envAt kennen zo de echte gain tijdens het uitklinken
+      try { v.g.gain.cancelScheduledValues(t); v.g.gain.setValueAtTime(g0, t); v.g.gain.setTargetAtTime(0, t, r / 4); } catch (e) { /* ok */ }
+      const stopAt = t + (r / 4) * Math.log(Math.max(1, g0 / 1e-4)) + 0.05; // stoppen zodra de stem onder -80 dB is, niet pas na 1,6 x uitklinken
+      for (const o of v.src) { try { o.stop(stopAt); } catch (e) { /* ok */ } }
     }
     function panic(t) { t = Number.isFinite(t) ? t : now(); for (const v of [...voices]) killVoice(v, t); held.clear(); chord.clear(); }
     // ---- pulsmotor ----

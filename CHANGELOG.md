@@ -4,6 +4,11 @@
 
 All notable changes to Patchkamer (the host and the desktop app) per version. The version number is in `patchkamer/version.json` and shown under **Settings > Version**. Older history is in the git log.
 
+## 0.52.5 (2026-12-29)
+
+### Fixed
+- **Cinematic Synth 1.17.2: clicks and high CPU under a fast step sequencer with a long release.** With e.g. Night Texture (release 4 s) under Rolling Techno (sixteenths) the synth hit the 32-voice limit and every new note stole the oldest voice. That voice jumped from nearly silent to its sustain level before fading out: an audible click, about 7 per second. The steal now starts from the real gain (measured: largest sample jump 0.20 to 0.001). A releasing voice also stops as soon as it is below -80 dB, instead of after 1.6 x the release time, so far fewer voices sound at once and CPU drops. Sound and settings are unchanged (rms equal). New test: `docs/tools/test-cinematic-voice-steal.py`.
+
 ## 0.52.4 (2026-12-07)
 
 ### Added

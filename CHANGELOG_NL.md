@@ -4,6 +4,11 @@
 
 Alle belangrijke wijzigingen in Patchkamer (de host en de desktop-app) per versie. Het versienummer staat in `patchkamer/version.json` en onder **Instellingen > Versie**. Oudere geschiedenis staat in het git-log.
 
+## 0.52.5 (2026-12-29)
+
+### Opgelost
+- **Cinematic Synth 1.17.2: tikken en hoge CPU onder een snelle stap-sequencer met een lange uitklink.** Bij bv. Night Texture (uitklinken 4 s) onder Rolling Techno (zestienden) liep de synth tegen de grens van 32 stemmen aan en kapte elke nieuwe noot de oudste stem af. Die stem sprong daarbij van bijna stil naar zijn houdniveau voordat hij wegfadede: een hoorbare tik, ongeveer 7 per seconde. Nu start de afkapping vanaf de echte gain (gemeten: grootste sprong 0,20 naar 0,001). Een uitklinkende stem stopt bovendien zodra hij onder -80 dB is, in plaats van na 1,6 x de uitklinktijd, zodat er veel minder stemmen tegelijk klinken en de CPU daalt. Klank en instellingen zijn ongewijzigd (rms gelijk). Nieuwe test: `docs/tools/test-cinematic-voice-steal.py`.
+
 ## 0.52.4 (2026-12-07)
 
 ### Toegevoegd
