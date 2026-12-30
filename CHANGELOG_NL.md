@@ -4,6 +4,11 @@
 
 Alle belangrijke wijzigingen in Patchkamer (de host en de desktop-app) per versie. Het versienummer staat in `patchkamer/version.json` en onder **Instellingen > Versie**. Oudere geschiedenis staat in het git-log.
 
+## 0.52.6 (2026-12-30)
+
+### Opgelost
+- **Convolution Reverb 1.0.2: Vroeg/laat hapert niet meer tijdens het spelen.** Een wissel van de balans bouwde de hele impulsrespons opnieuw op (70 tot 90 ms blokkade van de hoofdthread per aanpassing, en de galmstaart van wat al klonk viel weg). De impulsrespons is nu in een kop en een staart geknipt met elk een live gain, ook bij sturing via modulatie. Bij een vaste balans is de uitvoer identiek aan de vorige versie. Begin, Lengte en Stretch bouwen nog wel opnieuw op. Nieuwe test: `docs/tools/test-convolution-reverb-live.py`.
+
 ## 0.52.5 (2026-12-29)
 
 ### Opgelost

@@ -4,6 +4,11 @@
 
 All notable changes to Patchkamer (the host and the desktop app) per version. The version number is in `patchkamer/version.json` and shown under **Settings > Version**. Older history is in the git log.
 
+## 0.52.6 (2026-12-30)
+
+### Fixed
+- **Convolution Reverb 1.0.2: Early/tail no longer stutters while playing.** Changing the balance rebuilt the whole impulse response (a 70 to 90 ms main-thread stall per adjustment, and the reverb tail of what was already sounding dropped out). The impulse response is now split into a head and a tail with a live gain each, also when driven by modulation. At a fixed balance the output is identical to the previous version. Start, Length and Stretch still rebuild. New test: `docs/tools/test-convolution-reverb-live.py`.
+
 ## 0.52.5 (2026-12-29)
 
 ### Fixed

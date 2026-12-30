@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
+// 1.0.2 — Vroeg/laat (balance) werkt live: de impulsrespons wordt per bank in een kop (0 tot 96 ms) en een staart (vanaf 64 ms, met een vaste vertraging) geknipt, elk met een eigen gain, en de normalisatie op energie wordt live exact bijgehouden (ge²A + 2·ge·gt·B + gt²C). Een wissel van balans bouwt dus geen impulsrespons meer: geen blokkade van de hoofdthread (gemeten 80 ms naar 8 ms) en geen galmstaart die wegvalt. Bij een vaste balans is de uitvoer identiek aan 1.0.1. Begin, Lengte en Stretch bouwen nog wel opnieuw.
 // 1.0.1 — Kaartbreedte 520 px (minimaal 490): de titelbalk (naam, poorten, versiekeuze, knoppen) was 474 px breed en duwde de kaart van 460 px uit zijn voegen, waardoor de rechterkant ("0 ms", "20 Hz", "alles", de knoppen) werd afgekapt. De waardekolom van de knoppen is 84 px.
 // 1.0.0 — Nieuw apparaat (contract v1.28): convolutiegalm. De ingebouwde impulsresponsies worden bij het laden deterministisch gegenereerd (gezaaide ruis met een decaycurve per frequentieband, vroege reflecties, flutterecho,
 //          een dispersieve veerlus en modale resonanties; geen audiobestanden in het apparaat). Eigen impulsresponsies laden kan met loadAudio(files, info) (contract §13e): de audio komt nooit in de state.
@@ -111,24 +112,28 @@ function genIR(id, sr) {
   return { L: ch[0], R: ch[1] };
 }
 
-// bereken de buffer die de ConvolverNode krijgt: trim, stretch, balans vroeg/staart, fades en normalisatie op energie
+// bereken de buffers die de ConvolverNodes krijgen: trim, stretch en fades; daarna een kop (0 tot 96 ms) en een staart (vanaf 64 ms) met een
+// overlap van 32 ms waarin ze elkaar compenseren (gewicht 1-u en u). Vroeg/laat is zo een live gain per deel en geen nieuwe impulsrespons.
+// A, B en C zijn de energiesommen waarmee de normalisatie bij elke balans exact en live wordt bijgehouden.
+const SPLIT = 0.08, RAMP = 0.016;
 function shapeIR(src, sr, st) {
   const n0 = src.L.length, s0 = clamp(Math.round(st.start * 0.001 * sr), 0, Math.max(0, n0 - 64)), cut = Math.max(32, Math.min(n0 - s0, Math.round(st.length * sr)));
-  const r = st.stretch, m = Math.max(32, Math.round(cut * r)), out = [new Float32Array(m), new Float32Array(m)];
-  const split = 0.08 * sr, ge = st.balance > 0 ? 1 - st.balance : 1, gt = st.balance < 0 ? 1 + st.balance : 1, ramp = 0.016 * sr;
-  const fin = Math.max(1, Math.round(0.001 * sr)), fout = Math.max(8, Math.min(Math.round(0.05 * sr), Math.round(m * 0.05)));
+  const r = st.stretch, m = Math.max(32, Math.round(cut * r)), w = [new Float32Array(m), new Float32Array(m)];
+  const split = SPLIT * sr, ramp = RAMP * sr, fin = Math.max(1, Math.round(0.001 * sr)), fout = Math.max(8, Math.min(Math.round(0.05 * sr), Math.round(m * 0.05)));
   for (let c = 0; c < 2; c++) {
-    const a = c ? src.R : src.L, o = out[c];
+    const a = c ? src.R : src.L, o = w[c];
     for (let i = 0; i < m; i++) {
       const p = s0 + i / r, j = Math.floor(p), f = p - j, v = j + 1 < n0 ? a[j] * (1 - f) + a[j + 1] * f : (j < n0 ? a[j] : 0);
-      const u = clamp((i - (split - ramp)) / (2 * ramp), 0, 1), gain = ge + (gt - ge) * u, e = i < fin && s0 > 0 ? i / fin : 1, d = i > m - fout ? (m - i) / fout : 1;
-      o[i] = v * gain * e * d;
+      o[i] = v * (i < fin && s0 > 0 ? i / fin : 1) * (i > m - fout ? (m - i) / fout : 1);
     }
   }
-  let en = 0; for (let c = 0; c < 2; c++) for (let i = 0; i < m; i++) en += out[c][i] * out[c][i];
-  const sc = en > 1e-20 ? 1 / Math.sqrt(en / 2) : 0;
-  for (let c = 0; c < 2; c++) for (let i = 0; i < m; i++) out[c][i] *= sc;
-  return out;
+  const u = i => clamp((i - (split - ramp)) / (2 * ramp), 0, 1), i0 = Math.min(m - 1, Math.max(0, Math.floor(split - ramp))), H = Math.min(m, Math.ceil(split + ramp) + 1);
+  const head = [new Float32Array(H), new Float32Array(H)], tail = [new Float32Array(m - i0), new Float32Array(m - i0)]; let A = 0, B = 0, C = 0;
+  for (let c = 0; c < 2; c++) for (let i = 0; i < m; i++) {
+    const x = w[c][i], k = u(i), e = x * x; A += e * (1 - k) * (1 - k); B += e * k * (1 - k); C += e * k * k;
+    if (i < H) head[c][i] = x * (1 - k); if (i >= i0) tail[c][i - i0] = x * k;
+  }
+  return { head, tail, A, B, C, m, delay: i0 / sr };
 }
 
 const WNAME = 'nl-patchkamer-convolutionreverb-1-0-0';
@@ -145,7 +150,7 @@ class ConvGuard extends AudioWorkletProcessor {
 registerProcessor('${WNAME}', ConvGuard);`;
 
 export default {
-  id: 'nl.patchkamer.convolutionreverb', name: 'Convolution Reverb', version: '1.0.1', category: 'effect', kind: 'effect',
+  id: 'nl.patchkamer.convolutionreverb', name: 'Convolution Reverb', version: '1.0.2', category: 'effect', kind: 'effect',
   i18n: { en: { ports: { in: 'In', out: 'Out', mod: 'Mod' } } },
   ui: { width: 520, minWidth: 490 },
   ports: { audioIn: [{ id: 'in', name: 'In' }], audioOut: [{ id: 'out', name: 'Uit' }], eventIn: [], eventOut: [], modIn: [{ id: 'mod', name: 'Mod' }] },
@@ -153,15 +158,18 @@ export default {
     const nl = !!host && host.lang === 'nl', T = nl ? TXT.nl : TXT.en, NI = nl ? 1 : 2, sr = ctx.sampleRate || 48000;
     const fmt = (s, ...a) => a.reduce((x, v, i) => x.replace('{' + i + '}', v), s);
     const input = ctx.createGain(), inG = ctx.createGain(), dry = ctx.createGain(), pre = ctx.createDelay(0.5), wetIn = ctx.createGain();
-    const cA = ctx.createConvolver(), cB = ctx.createConvolver(), gA = ctx.createGain(), gB = ctx.createGain(), sum = ctx.createGain();
+    const sum = ctx.createGain(), D0 = (SPLIT - RAMP);
+    // twee banken (A/B) voor de kruisfade bij een nieuwe impulsrespons; elke bank heeft een kop en een staart (met vaste vertraging) met een eigen live gain
+    const mkBank = () => { const b = { h: ctx.createConvolver(), t: ctx.createConvolver(), dl: ctx.createDelay(0.5), gh: ctx.createGain(), gt: ctx.createGain(), gb: ctx.createGain(), A: 0, B: 0, C: 1, ok: false }; b.dl.delayTime.value = D0; b.gh.gain.value = 0; b.gt.gain.value = 0; return b; };
+    const bA = mkBank(), bB = mkBank(), banks = [bA, bB];
     const hp = ctx.createBiquadFilter(), lp = ctx.createBiquadFilter(), lo = ctx.createBiquadFilter(), hi = ctx.createBiquadFilter();
     const split = ctx.createChannelSplitter(2), merge = ctx.createChannelMerger(2), m1 = ctx.createGain(), m2 = ctx.createGain(), s1 = ctx.createGain(), s2 = ctx.createGain(), mid = ctx.createGain(), side = ctx.createGain(), sideN = ctx.createGain();
     const wet = ctx.createGain(), out = ctx.createGain();
-    for (const c of [cA, cB]) { c.normalize = false; c.channelCount = 2; c.channelCountMode = 'explicit'; }
+    for (const c of [bA.h, bA.t, bB.h, bB.t]) { c.normalize = false; c.channelCount = 2; c.channelCountMode = 'explicit'; }
     hp.type = 'highpass'; lp.type = 'lowpass'; lo.type = 'lowshelf'; hi.type = 'highshelf'; lo.frequency.value = 700; hi.frequency.value = 2200;
-    m1.gain.value = 0.5; m2.gain.value = 0.5; s1.gain.value = 0.5; s2.gain.value = -0.5; sideN.gain.value = -1; gA.gain.value = 1; gB.gain.value = 0;
+    m1.gain.value = 0.5; m2.gain.value = 0.5; s1.gain.value = 0.5; s2.gain.value = -0.5; sideN.gain.value = -1; bA.gb.gain.value = 1; bB.gb.gain.value = 0;
     input.connect(inG); inG.connect(dry).connect(out);
-    inG.connect(pre).connect(wetIn); wetIn.connect(cA).connect(gA).connect(sum); wetIn.connect(cB).connect(gB).connect(sum);
+    inG.connect(pre).connect(wetIn); for (const b of banks) { wetIn.connect(b.h).connect(b.gh).connect(b.gb).connect(sum); wetIn.connect(b.dl).connect(b.t).connect(b.gt).connect(b.gb); }
     sum.connect(hp).connect(lp).connect(lo).connect(hi).connect(split);
     split.connect(m1, 0).connect(mid); split.connect(m2, 1).connect(mid); split.connect(s1, 0).connect(side); split.connect(s2, 1).connect(side); side.connect(sideN);
     mid.connect(merge, 0, 0); mid.connect(merge, 0, 1); side.connect(merge, 0, 0); sideN.connect(merge, 0, 1);
@@ -176,21 +184,27 @@ export default {
       const set = (param, v, tc) => { if (init) param.value = v; else param.setTargetAtTime(v, t, tc); };
       set(pre.delayTime, E('predelay') / 1000, 0.08); set(hp.frequency, E('hp') <= 20.5 ? 0 : E('hp'), r); set(lp.frequency, E('lp') >= 19990 ? sr / 2 : E('lp'), r);   // aan de uiteinden doen de filters niets (hoogdoorlaat op 0 Hz en laagdoorlaat op Nyquist zijn transparant) set(lo.gain, -tl / 2, r); set(hi.gain, tl / 2, r); set(side.gain, E('width'), r);
       set(wet.gain, Math.sin(w * Math.PI / 2), r); set(dry.gain, Math.cos(w * Math.PI / 2), r);
+      for (const b of banks) bankGains(b, init);
+    }
+    // vroeg/laat: gain van kop en staart, met de normalisatie op energie van de bank zelf (exact: E = ge²A + 2 ge gt B + gt²C)
+    function bankGains(b, now) {
+      if (!b.ok) return; const bal = E('balance'), ge = bal > 0 ? 1 - bal : 1, gt = bal < 0 ? 1 + bal : 1, e = ge * ge * b.A + 2 * ge * gt * b.B + gt * gt * b.C, n = e > 1e-20 ? 1 / Math.sqrt(e / 2) : 0, t = ctx.currentTime;
+      if (now) { b.gh.gain.setValueAtTime(ge * n, t); b.gt.gain.setValueAtTime(gt * n, t); } else { b.gh.gain.setTargetAtTime(ge * n, t, 0.03); b.gt.gain.setTargetAtTime(gt * n, t, 0.03); }
     }
     // wissel naar een nieuwe impulsrespons met een kruisfade tussen A en B (geen tik); de oude convolver wordt daarna vrijgegeven
     function swap(first) {
-      const st = { start: E('start'), length: E('length'), stretch: E('stretch'), balance: E('balance') };
-      const data = shapeIR(source(), sr, st), buf = ctx.createBuffer(2, data[0].length, sr); for (let c = 0; c < 2; c++) { const d = buf.getChannelData(c); d.set(data[c].length > d.length ? data[c].subarray(0, d.length) : data[c]); }
-      const nowC = ctx.currentTime, idle = active ? cA : cB, idleG = active ? gA : gB, cur = active ? cB : cA, curG = active ? gB : gA;
-      idle.buffer = buf; builtLen = data[0].length / sr;
-      if (first) { idleG.gain.setValueAtTime(1, nowC); curG.gain.setValueAtTime(0, nowC); } else { idleG.gain.setTargetAtTime(1, nowC, 0.015); curG.gain.setTargetAtTime(0, nowC, 0.015); }
+      const st = { start: E('start'), length: E('length'), stretch: E('stretch') };
+      const data = shapeIR(source(), sr, st), mk = a => { const buf = ctx.createBuffer(2, a[0].length, sr); for (let c = 0; c < 2; c++) { const d = buf.getChannelData(c); d.set(a[c].length > d.length ? a[c].subarray(0, d.length) : a[c]); } return buf; };
+      const nowC = ctx.currentTime, idle = active ? bA : bB, cur = active ? bB : bA;
+      idle.h.buffer = mk(data.head); idle.t.buffer = mk(data.tail); idle.A = data.A; idle.B = data.B; idle.C = data.C; idle.ok = true; builtLen = data.m / sr; bankGains(idle, true);
+      if (first) { idle.gb.gain.setValueAtTime(1, nowC); cur.gb.gain.setValueAtTime(0, nowC); } else { idle.gb.gain.setTargetAtTime(1, nowC, 0.015); cur.gb.gain.setTargetAtTime(0, nowC, 0.015); }
       active = active ? 0 : 1; lastSwap = clock();
       if (!first) { clean = { node: cur, at: nowC + 0.5 }; if (!cleaner) cleaner = setInterval(sweep, 100); }
       if (lenNote) lenNote.textContent = fmt(T.nodes, builtLen.toFixed(2));
     }
     // de oude convolver gaat pas na 0,5 s audiotijd leeg (na de kruisfade); we kijken naar ctx.currentTime en niet naar de klok, zodat dit ook klopt als een offline context stilstaat
-    function sweep() { if (dead || !clean) { clearInterval(cleaner); cleaner = 0; return; } if (ctx.currentTime >= clean.at) { try { if (clean.node !== (active ? cB : cA)) clean.node.buffer = null; } catch { } clean = null; clearInterval(cleaner); cleaner = 0; } }
-    function wanted() { return [state.ir, userIR ? userName : '', E('start').toFixed(0), E('length').toFixed(2), E('stretch').toFixed(3), E('balance').toFixed(2)].join('|'); }
+    function sweep() { if (dead || !clean) { clearInterval(cleaner); cleaner = 0; return; } if (ctx.currentTime >= clean.at) { try { if (clean.node !== (active ? bB : bA)) { clean.node.h.buffer = null; clean.node.t.buffer = null; clean.node.ok = false; } } catch { } clean = null; clearInterval(cleaner); cleaner = 0; } }
+    function wanted() { return [state.ir, userIR ? userName : '', E('start').toFixed(0), E('length').toFixed(2), E('stretch').toFixed(3)].join('|'); }
     function rebuild(now) {
       if (dead) return; const k = wanted(); if (k === key && !now) return;
       if (timer) clearTimeout(timer);
@@ -218,7 +232,7 @@ export default {
       } catch (e) { errMsg = e && e.message ? e.message : String(e); }
       showNote();
     }
-    const knob = (el, k, f, step) => { const m = MODP.find(x => x[0] === k); return host.ui.knob(el, m[NI], [m[3], m[4], step], state[k], f, v => { state[k] = v; applyLive(); if (['start', 'length', 'stretch', 'balance'].includes(k)) rebuild(false); }, { default: defaults[k], id: k, group: m[9], scale: m[5] ? 'log' : undefined }); };
+    const knob = (el, k, f, step) => { const m = MODP.find(x => x[0] === k); return host.ui.knob(el, m[NI], [m[3], m[4], step], state[k], f, v => { state[k] = v; applyLive(); if (['start', 'length', 'stretch'].includes(k)) rebuild(false); }, { default: defaults[k], id: k, group: m[9], scale: m[5] ? 'log' : undefined }); };
     const pct = v => Math.round(v * 100) + '%', hz = v => v >= 1000 ? (v / 1000).toFixed(v >= 10000 ? 0 : 1) + ' kHz' : Math.round(v) + ' Hz';
     return {
       inputs: { in: input }, outputs: { out },
@@ -257,7 +271,7 @@ export default {
         applyLive(); rebuild(false);
         if (ui.ir) { ui.ir.value = state.ir; for (const k of Object.keys(ui)) if (k !== 'ir' && ui[k].set) ui[k].set(state[k]); showNote(); }
       },
-      destroy() { if (dead) return; dead = true; if (timer) clearTimeout(timer); if (cleaner) clearInterval(cleaner); [input, inG, dry, pre, wetIn, cA, cB, gA, gB, sum, hp, lp, lo, hi, split, merge, m1, m2, s1, s2, mid, side, sideN, wet, out, guard].forEach(n => { try { if (n) n.disconnect(); } catch { } }); cA.buffer = null; cB.buffer = null; userIR = null; cache.clear(); }
+      destroy() { if (dead) return; dead = true; if (timer) clearTimeout(timer); if (cleaner) clearInterval(cleaner); [input, inG, dry, pre, wetIn, ...banks.flatMap(b => [b.h, b.t, b.dl, b.gh, b.gt, b.gb]), sum, hp, lp, lo, hi, split, merge, m1, m2, s1, s2, mid, side, sideN, wet, out, guard].forEach(n => { try { if (n) n.disconnect(); } catch { } }); for (const b of banks) { b.h.buffer = null; b.t.buffer = null; } userIR = null; cache.clear(); }
     };
   }
 };
