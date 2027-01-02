@@ -4,6 +4,11 @@
 
 Alle belangrijke wijzigingen in Patchkamer (de host en de desktop-app) per versie. Het versienummer staat in `patchkamer/version.json` en onder **Instellingen > Versie**. Oudere geschiedenis staat in het git-log.
 
+## 0.52.7 (2026-12-30)
+
+### Opgelost
+- **Convolution Reverb 1.1.0: Lengte hapert niet meer tijdens het spelen.** Net als bij Vroeg/laat bouwde een wissel van Lengte de impulsrespons opnieuw op (70 tot 90 ms blokkade van de hoofdthread, en de galmstaart viel weg). De staart is nu in zeven segmenten geknipt met elk een live gain; Lengte stuurt die gains, ook via modulatie. **Let op:** de afkapping is zacht per segment (grenzen op 0,25, 0,5, 1, 2, 4 en 8 s) en niet scherp op de seconde, en de CPU ligt ongeveer 1,1 tot 1,3 keer hoger. Bij volle lengte is de uitvoer identiek aan de vorige versie. Begin en Stretch bouwen nog wel opnieuw op.
+
 ## 0.52.6 (2026-12-30)
 
 ### Opgelost

@@ -4,6 +4,11 @@
 
 All notable changes to Patchkamer (the host and the desktop app) per version. The version number is in `patchkamer/version.json` and shown under **Settings > Version**. Older history is in the git log.
 
+## 0.52.7 (2026-12-30)
+
+### Fixed
+- **Convolution Reverb 1.1.0: Length no longer stutters while playing.** Like Early/tail, changing Length rebuilt the impulse response (a 70 to 90 ms main-thread stall, and the reverb tail dropped out). The tail is now split into seven segments with a live gain each; Length drives those gains, also via modulation. **Note:** the cut is soft per segment (boundaries at 0.25, 0.5, 1, 2, 4 and 8 s), not sharp to the second, and CPU is about 1.1 to 1.3 times higher. At full length the output is identical to the previous version. Start and Stretch still rebuild.
+
 ## 0.52.6 (2026-12-30)
 
 ### Fixed

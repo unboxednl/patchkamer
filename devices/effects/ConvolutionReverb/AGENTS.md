@@ -41,7 +41,7 @@ Convolution Reverb is een `effect`: **presets, nooit tunes**. Het pack is `../..
 
 Gedrag van `setState` (getest): bereik afgekapt, een tekst/`null`/`NaN`/ontbrekende waarde geeft de startwaarde, een onbekende `ir` geeft `hall`, onbekende velden worden genegeerd. `ir: 'user'` zonder geladen bestand klinkt als Concertzaal en toont een melding; de state blijft `user`. De audio van een eigen IR hoort **niet** in een preset: maak presets alleen met ingebouwde IR's.
 
-`balance` werkt live (sinds 1.0.2): de impulsrespons is in een kop en een staart geknipt met elk een eigen gain, dus er wordt niets herbouwd en er valt geen galmstaart weg. Een wissel van `ir`, `start`, `length` of `stretch` bouwt een nieuwe buffer en kruisfade (60 ms), hoogstens ongeveer drie keer per seconde (debounce); bij modulatie van die vier gebeurt hetzelfde. Een eigen IR is hoogstens 12 s; langer wordt afgekapt.
+`balance` en `length` werken live (sinds 1.1.0; `length` als zachte afkapping per staartsegment: grenzen 0,25, 0,5, 1, 2, 4 en 8 s): de impulsrespons is in een kop en een staart geknipt met elk een eigen gain, dus er wordt niets herbouwd en er valt geen galmstaart weg. Een wissel van `ir`, `start` of `stretch` bouwt een nieuwe buffer en kruisfade (60 ms), hoogstens ongeveer drie keer per seconde (debounce); bij modulatie van die vier gebeurt hetzelfde. Een eigen IR is hoogstens 12 s; langer wordt afgekapt.
 
 ## Skins
 
